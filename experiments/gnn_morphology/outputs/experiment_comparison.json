@@ -1,0 +1,185 @@
+{
+  "device": "cpu",
+  "n_selected_images": 32,
+  "tinyvit_checkpoint": "C:\\Vishnu\\phD\\repos\\sem-fracture-deep-learning\\results\\tinyvit_21m\\checkpoints\\tinyvit_21m_best.pth",
+  "head_bypassed": true,
+  "backbone_frozen": true,
+  "mlp": {
+    "param_count": 180995,
+    "duration_sec": 11.318824529647827,
+    "test": {
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.3,
+      "per_class_precision": {
+        "as_rolled": 0.0,
+        "600C_annealed": 0.3333333333333333,
+        "1200C_annealed": 0.5
+      },
+      "per_class_recall": {
+        "as_rolled": 0.0,
+        "600C_annealed": 0.5,
+        "1200C_annealed": 0.5
+      },
+      "per_class_f1": {
+        "as_rolled": 0.0,
+        "600C_annealed": 0.4,
+        "1200C_annealed": 0.5
+      },
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        "as_rolled",
+        "600C_annealed",
+        "1200C_annealed"
+      ],
+      "loss": 1.106997698545456
+    },
+    "val": {
+      "accuracy": 0.5,
+      "macro_f1": 0.5,
+      "per_class_precision": {
+        "as_rolled": 1.0,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 0.3333333333333333
+      },
+      "per_class_recall": {
+        "as_rolled": 1.0,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 1.0
+      },
+      "per_class_f1": {
+        "as_rolled": 1.0,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        "as_rolled",
+        "600C_annealed",
+        "1200C_annealed"
+      ],
+      "loss": 1.0788120776414871
+    }
+  },
+  "graphsage": {
+    "param_count": 181123,
+    "duration_sec": 12.53083348274231,
+    "test": {
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.27777777777777773,
+      "per_class_precision": {
+        "as_rolled": 0.5,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 0.25
+      },
+      "per_class_recall": {
+        "as_rolled": 0.5,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 0.5
+      },
+      "per_class_f1": {
+        "as_rolled": 0.5,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 0.3333333333333333
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        "as_rolled",
+        "600C_annealed",
+        "1200C_annealed"
+      ],
+      "loss": 1.152896761894226
+    },
+    "val": {
+      "accuracy": 0.5,
+      "macro_f1": 0.5,
+      "per_class_precision": {
+        "as_rolled": 0.3333333333333333,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 1.0
+      },
+      "per_class_recall": {
+        "as_rolled": 1.0,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 1.0
+      },
+      "per_class_f1": {
+        "as_rolled": 0.5,
+        "600C_annealed": 0.0,
+        "1200C_annealed": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        "as_rolled",
+        "600C_annealed",
+        "1200C_annealed"
+      ],
+      "loss": 1.1419850140810013
+    }
+  },
+  "specimen_generalisation": "not_claimable_specimen_ids_unavailable",
+  "property_link_plan": "scaffold_only"
+}

@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.9666666666666667,
+  "macro_f1": 0.9665831244778613,
+  "per_class_precision": {
+    "as_rolled": 1.0,
+    "600C_annealed": 0.9,
+    "1200C_annealed": 1.0
+  },
+  "per_class_recall": {
+    "as_rolled": 0.9090909090909091,
+    "600C_annealed": 1.0,
+    "1200C_annealed": 1.0
+  },
+  "per_class_f1": {
+    "as_rolled": 0.9523809523809523,
+    "600C_annealed": 0.9473684210526315,
+    "1200C_annealed": 1.0
+  },
+  "confusion_matrix": [
+    [
+      10,
+      1,
+      0
+    ],
+    [
+      0,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "classes": [
+    "as_rolled",
+    "600C_annealed",
+    "1200C_annealed"
+  ],
+  "loss": 0.28151587786904503
+}

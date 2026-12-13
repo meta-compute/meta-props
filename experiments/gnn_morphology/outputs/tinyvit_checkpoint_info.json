@@ -1,0 +1,19 @@
+{
+  "path": "C:\\Vishnu\\phD\\repos\\sem-fracture-deep-learning\\results\\tinyvit_21m\\checkpoints\\tinyvit_21m_best.pth",
+  "exists": true,
+  "size_bytes": 82661837,
+  "format": "dict",
+  "model_name": "tiny_vit_21m_224.in1k",
+  "experiment": "head_only",
+  "epoch": 6,
+  "val_macro_f1": 0.9553510285698632,
+  "val_accuracy": 0.9821428571428571,
+  "class_to_idx": {
+    "Brittle": 0,
+    "Ductile": 1,
+    "Mixed": 2
+  },
+  "n_state_dict_keys": 296,
+  "has_classification_head": true,
+  "usage": "Load tiny_vit_21m_224.in1k via timm, apply state_dict, freeze parameters, call forward_features for spatial maps, bypass head for GNN node features."
+}

@@ -1,0 +1,12 @@
+{
+  "n_graphs": 198,
+  "grid": [
+    4,
+    4
+  ],
+  "n_nodes": 16,
+  "n_edges": 100,
+  "self_loops": true,
+  "connectivity": "undirected_8_neighbour",
+  "all_valid": true
+}

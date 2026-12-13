@@ -1,0 +1,51 @@
+{
+  "model": "graphsage_property_multihead",
+  "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\gnn_morphology\\outputs\\training\\property_heads\\graphsage_property_best.pt",
+  "best_epoch": 6,
+  "param_count": 181510,
+  "duration_sec": 90.38153457641602,
+  "strain_loss_weight": 0.05,
+  "label_level": "condition_shared_not_independent_per_image",
+  "targets": {
+    "condition": "classification",
+    "fracture_type": "classification",
+    "approx_fracture_strain_percent": "masked_regression",
+    "uts_mpa": "omitted"
+  },
+  "metrics": {
+    "train": {
+      "n": 141,
+      "condition_accuracy": 0.9858156028368794,
+      "condition_macro_f1": 0.9859931437789876,
+      "fracture_type_accuracy": 0.9645390070921985,
+      "fracture_type_macro_f1": 0.9573167040019375,
+      "n_strain": 97,
+      "strain_mae": 1.6419242190331529,
+      "strain_r2": 0.6629614407856073,
+      "loss": 0.24862590408811747
+    },
+    "val": {
+      "n": 30,
+      "condition_accuracy": 0.8333333333333334,
+      "condition_macro_f1": 0.8288613691090472,
+      "fracture_type_accuracy": 1.0,
+      "fracture_type_macro_f1": 1.0,
+      "n_strain": 20,
+      "strain_mae": 2.430290412902832,
+      "strain_r2": 0.38667562423447344,
+      "loss": 0.9218859687331132
+    },
+    "test": {
+      "n": 27,
+      "condition_accuracy": 0.7777777777777778,
+      "condition_macro_f1": 0.7900584795321638,
+      "fracture_type_accuracy": 0.6666666666666666,
+      "fracture_type_macro_f1": 0.6136724960254372,
+      "n_strain": 17,
+      "strain_mae": 2.2212430168600643,
+      "strain_r2": 0.49528748114979926,
+      "loss": 1.2873301011751648
+    }
+  },
+  "warning": "Strain/fracture-type labels are condition-level. Metrics are exploratory and do not establish specimen-independent property prediction."
+}

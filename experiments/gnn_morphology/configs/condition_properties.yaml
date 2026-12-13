@@ -1,0 +1,70 @@
+# Condition-level metadata extracted from the fractography PDF.
+# Only values explicitly supported by the document are filled.
+# UTS is absent from the PDF — not invented.
+
+source_pdf: "Fractography features in the short annealed FeMnAlCNi alloy.pdf"
+numeric_targets_available:
+  - approx_fracture_strain_percent
+numeric_targets_missing:
+  - uts_mpa
+  - yield_strength
+  - youngs_modulus
+  - full_stress_strain_curve
+
+notes:
+  - "Fracture strain values are approximate qualitative PDF mentions (~35%, ~42%)."
+  - "These are CONDITION-LEVEL values shared by all images of that condition."
+  - "1200C has qualitative brittle morphology but no numeric strain in the PDF."
+  - "Do not treat per-image rows as independent mechanical tests."
+
+conditions:
+  - condition_id: as_rolled
+    process_family: as-rolled
+    temperature_label: RT
+    temperature_C: null
+    anneal_C: 0
+    approx_fracture_strain_percent: 35
+    strain_source: "PDF: energy absorption ... strain level of ~ 35%"
+    strain_confidence: approximate_qualitative
+    uts_mpa: null
+    fracture_type: ductile_dimpled
+    fracture_type_source: "PDF: dimpled surface / microvoid coalescence"
+    mixed_mode_notes: "PDF also notes mixed tensile-shear propagation"
+    morphology_summary: "Dimpled ductile morphology with rolling-texture heterogeneity"
+
+  - condition_id: 600C_annealed
+    process_family: annealed
+    temperature_label: "600"
+    temperature_C: 600
+    anneal_C: 600
+    approx_fracture_strain_percent: 42
+    strain_source: "PDF: fracture strain of around ~ 42 %"
+    strain_confidence: approximate_qualitative
+    uts_mpa: null
+    fracture_type: ductile_dimpled
+    fracture_type_source: "PDF: coarse/hemispherical and equiaxed dimples"
+    mixed_mode_notes: "PDF notes some intergranular features"
+    morphology_summary: "Coarse/equiaxed dimples; more uniform plastic flow"
+
+  - condition_id: 1200C_annealed
+    process_family: annealed
+    temperature_label: "1200"
+    temperature_C: 1200
+    anneal_C: 1200
+    approx_fracture_strain_percent: null
+    strain_source: "No numeric fracture strain stated in PDF"
+    strain_confidence: unavailable
+    uts_mpa: null
+    fracture_type: brittle_cleavage_mixed
+    fracture_type_source: "PDF: cleavage / quasi-cleavage / intergranular decohesion"
+    mixed_mode_notes: "PDF: transitional ductile-to-dominant-brittle behaviour"
+    morphology_summary: "Cleavage/quasi-cleavage with intergranular decohesion"
+
+# Compact view (process, temperature, numeric strain):
+# process_family: [as-rolled, annealed, annealed]
+# temperature:    [RT, 600, 1200]
+# strain_%:       [35, 42, null]
+compact_order:
+  - as_rolled
+  - 600C_annealed
+  - 1200C_annealed

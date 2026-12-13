@@ -1,0 +1,154 @@
+# SEM Graph-Based Morphological Learning — experiment configuration
+# All scientific assumptions and pipeline decisions are recorded here.
+
+experiment:
+  name: gnn_morphology
+  version: "0.1.0"
+  stage: morphology_learning  # audit gate passed; TinyViT+GraphSAGE training enabled via run_train.py
+  random_seed: 42
+
+paths:
+  repo_root: null  # resolved at runtime relative to this file
+  images_dir: images
+  stress_strain_dir: stress_strain  # optional; absent is OK
+  stress_strain_notes_pdf: "Fractography features in the short annealed FeMnAlCNi alloy.pdf"
+  experiment_dir: experiments/gnn_morphology
+  output_data_dir: experiments/gnn_morphology/data
+  audit_dir: experiments/gnn_morphology/data/audit
+  processed_dir: experiments/gnn_morphology/data/processed
+  graphs_dir: experiments/gnn_morphology/data/graphs
+  splits_dir: experiments/gnn_morphology/data/splits
+  outputs_dir: experiments/gnn_morphology/outputs
+  glyph_templates_dir: experiments/gnn_morphology/assets/glyph_templates
+
+# TinyViT-21M reuse (do not overwrite this checkpoint; load read-only)
+tinyvit:
+  architecture: tiny_vit_21m_224.in1k
+  source_repo: ../sem-fracture-deep-learning
+  # User-specified head-only checkpoint
+  # Note: path includes checkpoints/ (the message omitted the separator).
+  checkpoint: "C:/Vishnu/phD/repos/sem-fracture-deep-learning/results/tinyvit_21m/checkpoints/tinyvit_21m_best.pth"
+  checkpoint_notes: >
+    Head-only TinyViT-21M trained on Brittle/Ductile/Mixed fracture classes.
+    For morphology GNN we freeze the backbone, bypass the classification head,
+    and extract spatial feature maps via forward_features (expected 576x7x7).
+  freeze_backbone: true
+  input_size: 224
+  expected_feature_channels: 576
+  expected_feature_spatial: [7, 7]
+  node_grid: [4, 4]  # adaptive pool -> 16 nodes; set [8, 8] for 64 nodes if desired
+  pretrained_fallback_if_checkpoint_missing: false
+
+conditions:
+  labels:
+    - as_rolled
+    - 600C_annealed
+    - 1200C_annealed
+  filename_rules:
+    - pattern: "(?i)^1200"
+      label: 1200C_annealed
+      match: prefix
+    - pattern: "(?i)^600"
+      label: 600C_annealed
+      match: prefix
+    - pattern: "(?i)^(As[-_ ]?Rolled)"
+      label: as_rolled
+      match: prefix
+  # Intentionally prefix-based so '1200' is never confused with '600'.
+
+scale:
+  # Prefer calibrated physical scale over printed magnification alone.
+  prefer_physical_scale: true
+  physical_scale_key: um_per_px_rounded
+  physical_scale_rounding_decimals: 4
+  magnification_binning: exact  # use parsed integer magnification when physical scale unavailable
+  selection_mode: all_images  # options: maximin_across_conditions (32 scale-matched images), all_images (all valid images)
+  # Optional override for later experiments, e.g. "1000x" or {"um_per_px": 0.2242}
+  selected_scale_override: null
+  require_all_three_conditions: true
+  # Do not mix incompatible scales automatically when metadata is insufficient.
+  refuse_mixed_scales_without_metadata: true
+
+metadata_extraction:
+  methods_in_order:
+    - filename_magnification
+    - embedded_image_metadata
+    - sem_databar_ocr
+    - scale_bar_geometry
+  assumptions:
+    - "Do not infer magnification from raw pixel width/height alone."
+    - "HFW (µm or mm) is assumed to span the full exported image width in pixels (validated against scale-bar length on Thermo Fisher Apreo exports)."
+    - "µm/px = HFW_um / image_width_px when HFW OCR succeeds."
+    - "Scale-bar geometry is used as an independent cross-check; disagreement is flagged, not silently averaged."
+    - "Images with uncertain scale remain in the audit manifest and may be excluded from training selection."
+  databar:
+    instrument_family: ThermoFisher_Apreo
+    dark_row_fraction_threshold: 0.35
+    value_threshold: 180
+    expected_image_size: [1536, 1094]
+
+dataset_preparation:
+  preserve_originals: true
+  copy_mode: symlink_or_copy  # copy on Windows if symlink fails
+  detect_exact_duplicates: true
+  detect_near_duplicates: true
+  near_duplicate_ahash_max_distance: 2
+  preprocessing:
+    # Morphology-preserving; no aggressive colour jitter / elastic warps.
+    crop_databar_for_model_input: true
+    resize: 224
+    normalize: imagenet
+  specimen_id:
+    policy: >
+      Filenames follow '<Condition> (N).jpg' where N appears to be an acquisition
+      index, not a verified independent specimen ID. Specimen identity is therefore
+      treated as UNKNOWN. Evaluation is exploratory condition distinction and cannot
+      claim specimen-independent generalisation unless specimen IDs are supplied later.
+
+splits:
+  strategy: stratified_by_condition
+  ratios: [0.7, 0.15, 0.15]
+  group_by_specimen_when_available: true
+  keep_near_duplicates_together: true
+
+training_placeholders:
+  # Recorded now; not executed until audit is accepted.
+  mlp_baseline:
+    hidden_dims: [256, 128]
+    dropout: 0.3
+    epochs: 50
+    lr: 0.001
+  graphsage:
+    hidden_dim: 128
+    num_layers: 2
+    dropout: 0.3
+    epochs: 50
+    lr: 0.001
+    graph: undirected_8_neighbor_self_loops
+
+property_heads:
+  # Shared GraphSAGE encoder + heads (no UTS until measured values exist)
+  epochs: 50
+  lr: 0.001
+  hidden_dim: 128
+  dropout: 0.3
+  strain_loss_weight: 0.05  # scales MSE on fracture-strain percent
+  targets:
+    - condition
+    - fracture_type
+    - approx_fracture_strain_percent
+  omitted_targets:
+    - uts_mpa
+  label_level: condition_shared
+
+stress_strain:
+  mandatory: false
+  catalogue_only: true
+  do_not_assign_condition_curves_to_individual_images: true
+  # Strain regression is allowed as an exploratory condition-level head.
+  do_not_train_regression_in_this_experiment: false
+
+reproducibility:
+  save_package_versions: true
+  resume_from_intermediates: true
+  device: auto  # cuda if available else cpu

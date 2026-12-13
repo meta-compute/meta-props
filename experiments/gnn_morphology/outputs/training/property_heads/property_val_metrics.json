@@ -1,0 +1,11 @@
+{
+  "n": 30,
+  "condition_accuracy": 0.8333333333333334,
+  "condition_macro_f1": 0.8288613691090472,
+  "fracture_type_accuracy": 1.0,
+  "fracture_type_macro_f1": 1.0,
+  "n_strain": 20,
+  "strain_mae": 1.8773000717163086,
+  "strain_r2": 0.4910716425524253,
+  "loss": 0.5474306745900928
+}

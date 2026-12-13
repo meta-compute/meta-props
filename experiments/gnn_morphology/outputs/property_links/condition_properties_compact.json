@@ -1,0 +1,32 @@
+{
+  "condition_id": [
+    "as_rolled",
+    "600C_annealed",
+    "1200C_annealed"
+  ],
+  "process_family": [
+    "as-rolled",
+    "annealed",
+    "annealed"
+  ],
+  "temperature_label": [
+    "RT",
+    "600",
+    "1200"
+  ],
+  "approx_fracture_strain_percent": [
+    35,
+    42,
+    null
+  ],
+  "fracture_type": [
+    "ductile_dimpled",
+    "ductile_dimpled",
+    "brittle_cleavage_mixed"
+  ],
+  "uts_mpa": [
+    null,
+    null,
+    null
+  ]
+}

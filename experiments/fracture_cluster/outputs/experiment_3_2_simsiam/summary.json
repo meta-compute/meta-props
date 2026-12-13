@@ -1,0 +1,23 @@
+{
+  "experiment": "3_2_simsiam",
+  "training_completed_successfully": true,
+  "n_original_images_used": 198,
+  "n_duplicate_metadata_filenames_skipped": 0,
+  "n_missing_metadata_files_skipped": 0,
+  "n_unlisted_image_files_skipped": 0,
+  "number_of_training_epochs": 4,
+  "final_training_loss": -0.70156631,
+  "best_training_loss": -0.7015663126502374,
+  "best_checkpoint_path": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_3_2_simsiam\\checkpoints\\adapted_tinyvit_encoder.pth",
+  "full_simsiam_checkpoint_path": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_3_2_simsiam\\checkpoints\\simsiam_full.pth",
+  "training_history": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_3_2_simsiam\\training_history.csv",
+  "loss_curve": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_3_2_simsiam\\loss_curve.png",
+  "independent_encoder_load_verified": true,
+  "verification_embedding_shape": [
+    1,
+    576
+  ],
+  "verification_image": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\images\\1200C (1).jpg",
+  "labels_used": false,
+  "cluster_ids_used_as_labels": false
+}

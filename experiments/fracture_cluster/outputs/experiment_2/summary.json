@@ -1,0 +1,156 @@
+{
+  "experiment": 2,
+  "description": "Cosine similarity, nearest neighbours, PCA, UMAP, condition comparison, and unsupervised clusters on experiment 1 embeddings.",
+  "seed": 42,
+  "n_images": 198,
+  "embedding_source": "experiment_1/embeddings_l2.npy",
+  "condition_scale_magnification_used": false,
+  "condition_comparison": {
+    "condition_column": "condition",
+    "used_as_embedding_or_clustering_input": false,
+    "summary_csv": "cluster_condition_summary.csv",
+    "percentage_denominator": "images assigned to each cluster, including HDBSCAN noise"
+  },
+  "pseudo_labels_generated": false,
+  "classification_accuracy_claimed": false,
+  "cosine_similarity": {
+    "matrix": "cosine_similarity.npy",
+    "csv": "cosine_similarity.csv",
+    "diagonal": 1.0
+  },
+  "nearest_neighbours": {
+    "k": 5,
+    "csv": "nearest_neighbours.csv",
+    "self_excluded": true
+  },
+  "pca": {
+    "n_components": 2,
+    "explained_variance_ratio": [
+      0.19581107795238495,
+      0.14110945165157318
+    ],
+    "coordinates": "pca_coordinates.csv",
+    "plot": "plots/pca.png",
+    "condition_plot": "plots/pca_condition.png"
+  },
+  "umap": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "compatibility_layout": true,
+    "coordinates": "umap_coordinates.csv",
+    "plot": "plots/umap.png",
+    "condition_plot": "plots/umap_condition.png"
+  },
+  "hierarchical": [
+    {
+      "algorithm": "hierarchical_average_cosine",
+      "parameter": "n_clusters=3",
+      "distance": "cosine",
+      "linkage": "average",
+      "cluster_sizes": {
+        "0": 111,
+        "1": 7,
+        "2": 80
+      },
+      "noise_count": 0,
+      "note": "Hierarchical clustering assigns every image. It does not emit a noise label."
+    },
+    {
+      "algorithm": "hierarchical_average_cosine",
+      "parameter": "n_clusters=4",
+      "distance": "cosine",
+      "linkage": "average",
+      "cluster_sizes": {
+        "0": 48,
+        "1": 63,
+        "2": 7,
+        "3": 80
+      },
+      "noise_count": 0,
+      "note": "Hierarchical clustering assigns every image. It does not emit a noise label."
+    },
+    {
+      "algorithm": "hierarchical_average_cosine",
+      "parameter": "n_clusters=5",
+      "distance": "cosine",
+      "linkage": "average",
+      "cluster_sizes": {
+        "0": 48,
+        "1": 63,
+        "2": 7,
+        "3": 79,
+        "4": 1
+      },
+      "noise_count": 0,
+      "note": "Hierarchical clustering assigns every image. It does not emit a noise label."
+    }
+  ],
+  "hdbscan": {
+    "available": true,
+    "metric": "cosine_precomputed",
+    "min_cluster_size": 5,
+    "n_clusters": 2,
+    "n_noise": 107,
+    "noise_label": -1,
+    "noise_kept_separate": true,
+    "cluster_sizes": {
+      "0": 80,
+      "1": 11
+    }
+  },
+  "medoids_csv": "medoids.csv",
+  "medoid_definition": "Member with the highest mean cosine similarity to the other members of its cluster. Noise points have no medoid.",
+  "cluster_assignments_csv": "cluster_assignments.csv",
+  "contact_sheets": [
+    "contact_sheets\\hierarchical_k3\\cluster_00.jpg",
+    "contact_sheets\\hierarchical_k3\\cluster_01.jpg",
+    "contact_sheets\\hierarchical_k3\\cluster_02.jpg",
+    "contact_sheets\\hierarchical_k4\\cluster_00.jpg",
+    "contact_sheets\\hierarchical_k4\\cluster_01.jpg",
+    "contact_sheets\\hierarchical_k4\\cluster_02.jpg",
+    "contact_sheets\\hierarchical_k4\\cluster_03.jpg",
+    "contact_sheets\\hierarchical_k5\\cluster_00.jpg",
+    "contact_sheets\\hierarchical_k5\\cluster_01.jpg",
+    "contact_sheets\\hierarchical_k5\\cluster_02.jpg",
+    "contact_sheets\\hierarchical_k5\\cluster_03.jpg",
+    "contact_sheets\\hierarchical_k5\\cluster_04.jpg",
+    "contact_sheets\\hdbscan\\cluster_00.jpg",
+    "contact_sheets\\hdbscan\\cluster_01.jpg",
+    "contact_sheets\\hdbscan\\noise.jpg"
+  ],
+  "grouped_image_folders": [
+    "grouped_images/hierarchical_k3/cluster_02",
+    "grouped_images/hierarchical_k3/cluster_00",
+    "grouped_images/hierarchical_k3/cluster_01",
+    "grouped_images/hierarchical_k4/cluster_03",
+    "grouped_images/hierarchical_k4/cluster_00",
+    "grouped_images/hierarchical_k4/cluster_01",
+    "grouped_images/hierarchical_k4/cluster_02",
+    "grouped_images/hierarchical_k5/cluster_03",
+    "grouped_images/hierarchical_k5/cluster_00",
+    "grouped_images/hierarchical_k5/cluster_01",
+    "grouped_images/hierarchical_k5/cluster_02",
+    "grouped_images/hierarchical_k5/cluster_04",
+    "grouped_images/hdbscan/cluster_00",
+    "grouped_images/hdbscan/noise",
+    "grouped_images/hdbscan/cluster_01"
+  ],
+  "disclaimer": "Cluster ids are unsupervised groupings of TinyViT embeddings. They are not fracture-class labels, and this run does not estimate classification accuracy.",
+  "plots": [
+    "dendrogram.png",
+    "pca.png",
+    "pca_condition.png",
+    "pca_hdbscan.png",
+    "pca_hierarchical_k3.png",
+    "pca_hierarchical_k4.png",
+    "pca_hierarchical_k5.png",
+    "umap.png",
+    "umap_condition.png",
+    "umap_hdbscan.png",
+    "umap_hierarchical_k3.png",
+    "umap_hierarchical_k4.png",
+    "umap_hierarchical_k5.png"
+  ]
+}

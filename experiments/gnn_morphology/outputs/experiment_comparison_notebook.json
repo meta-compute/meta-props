@@ -1,0 +1,60 @@
+{
+  "condition_baselines": [
+    {
+      "model": "TinyViT+MLP",
+      "test_acc": 0.7037037037037037,
+      "test_macro_f1": 0.7099673202614379,
+      "params": 180995,
+      "seconds": 53.8
+    },
+    {
+      "model": "TinyViT+GraphSAGE",
+      "test_acc": 0.7407407407407407,
+      "test_macro_f1": 0.74234606123151,
+      "params": 181123,
+      "seconds": 69.6
+    }
+  ],
+  "property_heads": {
+    "model": "GraphSAGE multi-head (condition + fracture_type + strain)",
+    "test_condition_macro_f1": 0.823391812865497,
+    "test_fracture_type_macro_f1": 0.75,
+    "test_strain_mae": 1.3850133559283089,
+    "n_strain_test": 17,
+    "params": 181510,
+    "seconds": 94.1,
+    "warning": "Strain/fracture-type labels are condition-level. Metrics are exploratory and do not establish specimen-independent property prediction."
+  },
+  "compact_property_arrays": {
+    "condition_id": [
+      "as_rolled",
+      "600C_annealed",
+      "1200C_annealed"
+    ],
+    "process_family": [
+      "as-rolled",
+      "annealed",
+      "annealed"
+    ],
+    "temperature_label": [
+      "RT",
+      "600",
+      "1200"
+    ],
+    "approx_fracture_strain_percent": [
+      35,
+      42,
+      null
+    ],
+    "fracture_type": [
+      "ductile_dimpled",
+      "ductile_dimpled",
+      "brittle_cleavage_mixed"
+    ],
+    "uts_mpa": [
+      null,
+      null,
+      null
+    ]
+  }
+}

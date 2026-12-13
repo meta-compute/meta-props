@@ -1,0 +1,34 @@
+{
+  "experiment": "experiment_4_morphology",
+  "device": "cpu",
+  "seed": 42,
+  "labels": [
+    "dimple_like",
+    "faceted",
+    "layered",
+    "granular",
+    "smooth",
+    "rough",
+    "uniform",
+    "heterogeneous"
+  ],
+  "label_encoding": {
+    "1": "clearly present",
+    "0": "clearly absent",
+    "-1": "unclear",
+    "empty": "ignored"
+  },
+  "split": "by_parent_image",
+  "validation_fraction": 0.2,
+  "freeze_encoder_initially": true,
+  "optional_gradual_encoder_finetuning": false,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 20,
+  "early_stopping_patience": 4,
+  "minimum_reliable_examples_per_label": 10,
+  "class_weighting": "inverse positive/negative ratio",
+  "loss": "masked binary cross entropy with logits",
+  "training_allowed_now": false
+}

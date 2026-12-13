@@ -1,0 +1,40 @@
+{
+  "experiment": "3_2_simsiam",
+  "seed": 42,
+  "device": "cpu",
+  "n_original_images_used": 198,
+  "batch_size": 8,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 4,
+  "early_stopping_patience": 2,
+  "source_checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+  "model_name": "tiny_vit_21m_224.in1k",
+  "embedding_dim": 576,
+  "projection_dim": 512,
+  "prediction_dim": 512,
+  "augmentations": [
+    "RGB",
+    "bilinear resize to 224",
+    "horizontal flip",
+    "rotation +/-2 degrees",
+    "brightness 0.05",
+    "contrast 0.05",
+    "optional mild Gaussian noise 0.01"
+  ],
+  "preprocessing": {
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "labels_used": [],
+  "cluster_ids_used_as_labels": false,
+  "validation_split_used": false
+}

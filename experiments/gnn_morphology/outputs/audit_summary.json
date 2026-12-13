@@ -1,0 +1,199 @@
+{
+  "n_images_found": 198,
+  "images_per_condition": {
+    "as_rolled": 67,
+    "600C_annealed": 67,
+    "1200C_annealed": 64,
+    "unclassified": 0
+  },
+  "unclassified_filenames": [],
+  "scale_distribution_per_condition": {
+    "0.2695": {
+      "as_rolled": 7,
+      "600C_annealed": 14,
+      "1200C_annealed": 4,
+      "unclassified": 0
+    },
+    "0.0540": {
+      "as_rolled": 9,
+      "600C_annealed": 12,
+      "1200C_annealed": 11,
+      "unclassified": 0
+    },
+    "0.1348": {
+      "as_rolled": 8,
+      "600C_annealed": 13,
+      "1200C_annealed": 7,
+      "unclassified": 0
+    },
+    "0.6771": {
+      "as_rolled": 0,
+      "600C_annealed": 0,
+      "1200C_annealed": 9,
+      "unclassified": 0
+    },
+    "0.3372": {
+      "as_rolled": 0,
+      "600C_annealed": 0,
+      "1200C_annealed": 8,
+      "unclassified": 0
+    },
+    "0.0898": {
+      "as_rolled": 0,
+      "600C_annealed": 0,
+      "1200C_annealed": 9,
+      "unclassified": 0
+    },
+    "0.5397": {
+      "as_rolled": 3,
+      "600C_annealed": 4,
+      "1200C_annealed": 3,
+      "unclassified": 0
+    },
+    "0.0677": {
+      "as_rolled": 2,
+      "600C_annealed": 2,
+      "1200C_annealed": 1,
+      "unclassified": 0
+    },
+    "1.3477": {
+      "as_rolled": 0,
+      "600C_annealed": 7,
+      "1200C_annealed": 3,
+      "unclassified": 0
+    },
+    "0.1686": {
+      "as_rolled": 0,
+      "600C_annealed": 0,
+      "1200C_annealed": 4,
+      "unclassified": 0
+    },
+    "4000x": {
+      "as_rolled": 5,
+      "600C_annealed": 7,
+      "1200C_annealed": 3,
+      "unclassified": 0
+    },
+    "unknown": {
+      "as_rolled": 2,
+      "600C_annealed": 3,
+      "1200C_annealed": 2,
+      "unclassified": 0
+    },
+    "0.0768": {
+      "as_rolled": 0,
+      "600C_annealed": 4,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "3500x": {
+      "as_rolled": 0,
+      "600C_annealed": 1,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "0.2246": {
+      "as_rolled": 7,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "2400x": {
+      "as_rolled": 4,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "0.8984": {
+      "as_rolled": 8,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "150x": {
+      "as_rolled": 2,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "0.4499": {
+      "as_rolled": 7,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "0.1126": {
+      "as_rolled": 2,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    },
+    "1.7969": {
+      "as_rolled": 1,
+      "600C_annealed": 0,
+      "1200C_annealed": 0,
+      "unclassified": 0
+    }
+  },
+  "selected_dominant_scale": {
+    "status": "ok",
+    "scale_key": "all_images",
+    "scale_type": null,
+    "notes": [
+      "all_images mode: bypassed scale filtering"
+    ],
+    "counts_by_condition": {
+      "as_rolled": 67,
+      "600C_annealed": 67,
+      "1200C_annealed": 64
+    }
+  },
+  "n_selected_for_training": 198,
+  "n_excluded": 0,
+  "exclusion_reason_counts": {},
+  "n_uncertain_metadata": 29,
+  "uncertain_reason_counts": {
+    "scale_crosscheck_failed": 20,
+    "databar_partial": 22,
+    "magnification_unknown": 7,
+    "physical_scale_unknown": 9,
+    "databar_failed": 7
+  },
+  "duplicate_groups": {
+    "n_groups": 45,
+    "n_exact": 0,
+    "n_near": 45
+  },
+  "specimen_leakage": {
+    "specimen_ids_available": false,
+    "policy": "Filename indices are treated as acquisition numbers only. Images within a condition may belong to a single specimen; models learn an exploratory condition distinction and cannot establish specimen-independent generalisation."
+  },
+  "stress_strain_catalogue": {
+    "n_files": 1,
+    "notes": "Catalogue only; no per-image curve assignment; no regression training."
+  },
+  "halt_training": false,
+  "halt_reason": null,
+  "tinyvit_checkpoint": {
+    "path": "C:\\Vishnu\\phD\\repos\\sem-fracture-deep-learning\\results\\tinyvit_21m\\checkpoints\\tinyvit_21m_best.pth",
+    "exists": true,
+    "size_bytes": 82661837,
+    "format": "dict",
+    "model_name": "tiny_vit_21m_224.in1k",
+    "experiment": "head_only",
+    "epoch": 6,
+    "val_macro_f1": 0.9553510285698632,
+    "val_accuracy": 0.9821428571428571,
+    "class_to_idx": {
+      "Brittle": 0,
+      "Ductile": 1,
+      "Mixed": 2
+    },
+    "n_state_dict_keys": 296,
+    "has_classification_head": true,
+    "usage": "Load tiny_vit_21m_224.in1k via timm, apply state_dict, freeze parameters, call forward_features for spatial maps, bypass head for GNN node features."
+  },
+  "n_contact_sheets": 36,
+  "repo_root": "C:\\Vishnu\\phD\\repos\\meta-props",
+  "images_dir": "C:\\Vishnu\\phD\\repos\\meta-props\\images"
+}

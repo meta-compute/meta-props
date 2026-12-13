@@ -1,0 +1,793 @@
+filename,algorithm,parameter,cluster_id,is_noise,is_medoid,medoid_filename,cosine_to_medoid
+1200C (1).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.831878
+1200C (10).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.713110
+1200C (11).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.586603
+1200C (12).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.670304
+1200C (13).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.740660
+1200C (14).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.652631
+1200C (15).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.604640
+1200C (16).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.752627
+1200C (17).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.672421
+1200C (18).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.770764
+1200C (19).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.657829
+1200C (2).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.773016
+1200C (20).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.571645
+1200C (21).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.632836
+1200C (22).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.698524
+1200C (23).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.697682
+1200C (24).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.634593
+1200C (25).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.733264
+1200C (26).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.727823
+1200C (27).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.534356
+1200C (28).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.536229
+1200C (29).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.517119
+1200C (3).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.621878
+1200C (30).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.515115
+1200C (31).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.570168
+1200C (32).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.617673
+1200C (33).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.685960
+1200C (34).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.797388
+1200C (35).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.502640
+1200C (36).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.657299
+1200C (37).jpg,hierarchical_average_cosine,n_clusters=3,2,False,True,1200C (37).jpg,1.000000
+1200C (38).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.694236
+1200C (39).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.694615
+1200C (4).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.609369
+1200C (40).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.998988
+1200C (41).jpg,hierarchical_average_cosine,n_clusters=3,0,False,True,1200C (41).jpg,1.000000
+1200C (42).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.713499
+1200C (43).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.719742
+1200C (44).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.708424
+1200C (45).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.710981
+1200C (46).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.548221
+1200C (47).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.765583
+1200C (48).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.765247
+1200C (49).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.545423
+1200C (5).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.559337
+1200C (50).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.780717
+1200C (51).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.786895
+1200C (52).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.559745
+1200C (53).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.560246
+1200C (54).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.640939
+1200C (55).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.645154
+1200C (56).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.702965
+1200C (57).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.686725
+1200C (58).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.686985
+1200C (59).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.819734
+1200C (6).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.701365
+1200C (60).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.816920
+1200C (61).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.687733
+1200C (62).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.692315
+1200C (63).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.571309
+1200C (64).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.916459
+1200C (7).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.610933
+1200C (8).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.544094
+1200C (9).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.597100
+600C (1).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.701345
+600C (10).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.561052
+600C (11).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.666802
+600C (12).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.668326
+600C (13).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.646215
+600C (14).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.744777
+600C (15).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.611513
+600C (16).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.625118
+600C (17).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.600977
+600C (18).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.718028
+600C (19).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.713586
+600C (2).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.731162
+600C (20).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.724752
+600C (21).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.532977
+600C (22).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.551052
+600C (23).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.669524
+600C (24).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.660526
+600C (25).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.628080
+600C (26).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.802786
+600C (27).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.800362
+600C (28).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.626989
+600C (29).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.655505
+600C (3).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.666626
+600C (30).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.628455
+600C (31).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.668855
+600C (32).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.682958
+600C (33).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.680439
+600C (34).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.717719
+600C (35).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.717949
+600C (36).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.686987
+600C (37).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.679992
+600C (38).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.616451
+600C (39).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.615778
+600C (4).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.732877
+600C (40).jpg,hierarchical_average_cosine,n_clusters=3,1,False,False,600C (42).jpg,0.998201
+600C (41).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.695460
+600C (42).jpg,hierarchical_average_cosine,n_clusters=3,1,False,True,600C (42).jpg,1.000000
+600C (43).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.657347
+600C (44).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.660467
+600C (45).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.753747
+600C (46).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.759652
+600C (47).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.615770
+600C (48).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.615762
+600C (49).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.552214
+600C (5).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.749218
+600C (50).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.551794
+600C (51).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.747340
+600C (52).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.744841
+600C (53).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.651353
+600C (54).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.657250
+600C (55).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.589243
+600C (56).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.592135
+600C (57).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.607480
+600C (58).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.609048
+600C (59).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.660265
+600C (6).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.619101
+600C (60).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.660707
+600C (61).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.803573
+600C (62).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.802488
+600C (63).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.705326
+600C (64).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.710034
+600C (65).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.608121
+600C (66).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.603607
+600C (67).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.669778
+600C (7).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.627012
+600C (8).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.591522
+600C (9).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.751288
+As-Rolled (1).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.499005
+As-Rolled (10).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.498284
+As-Rolled (11).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.431872
+As-Rolled (12).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.426446
+As-Rolled (13).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.446957
+As-Rolled (14).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.590856
+As-Rolled (15).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.583063
+As-Rolled (16).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.574244
+As-Rolled (17).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.470169
+As-Rolled (18).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.466113
+As-Rolled (19).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.469247
+As-Rolled (2).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.598246
+As-Rolled (20).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.562460
+As-Rolled (21).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.488192
+As-Rolled (22).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.494431
+As-Rolled (23).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.469430
+As-Rolled (24).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.581758
+As-Rolled (25).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.684528
+As-Rolled (26).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.603330
+As-Rolled (27).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.415835
+As-Rolled (28).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.585771
+As-Rolled (29).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.569541
+As-Rolled (3).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.572217
+As-Rolled (30).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.612135
+As-Rolled (31).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.678508
+As-Rolled (32).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.478453
+As-Rolled (33).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.528046
+As-Rolled (34).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.704455
+As-Rolled (35).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.723403
+As-Rolled (36).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.726808
+As-Rolled (37).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.602294
+As-Rolled (38).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.602798
+As-Rolled (39).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.711020
+As-Rolled (4).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.557078
+As-Rolled (40).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.710316
+As-Rolled (41).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.712208
+As-Rolled (42).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.514928
+As-Rolled (43).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.554084
+As-Rolled (44).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.541839
+As-Rolled (45).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.557775
+As-Rolled (46).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.595202
+As-Rolled (47).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.625185
+As-Rolled (48).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.551346
+As-Rolled (49).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.581053
+As-Rolled (5).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.552233
+As-Rolled (50).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.630958
+As-Rolled (51).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.531169
+As-Rolled (52).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.609190
+As-Rolled (53).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.397807
+As-Rolled (54).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.536087
+As-Rolled (55).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.620499
+As-Rolled (56).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.609165
+As-Rolled (57).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.551263
+As-Rolled (58).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.570833
+As-Rolled (59).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.627472
+As-Rolled (6).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.765640
+As-Rolled (60).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.669661
+As-Rolled (61).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.672466
+As-Rolled (62).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.528025
+As-Rolled (63).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.495389
+As-Rolled (64).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.667097
+As-Rolled (65).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.670804
+As-Rolled (66).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.524589
+As-Rolled (67).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.454953
+As-Rolled (7).jpg,hierarchical_average_cosine,n_clusters=3,2,False,False,1200C (37).jpg,0.764229
+As-Rolled (8).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.540722
+As-Rolled (9).jpg,hierarchical_average_cosine,n_clusters=3,0,False,False,1200C (41).jpg,0.536102
+1200C (1).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.831878
+1200C (10).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.655921
+1200C (11).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.726421
+1200C (12).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.670304
+1200C (13).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.740660
+1200C (14).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.751676
+1200C (15).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.672281
+1200C (16).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.752627
+1200C (17).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.672421
+1200C (18).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.633019
+1200C (19).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.572291
+1200C (2).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.526415
+1200C (20).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.501752
+1200C (21).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.632836
+1200C (22).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.698524
+1200C (23).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.697682
+1200C (24).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.634593
+1200C (25).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.733264
+1200C (26).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.727823
+1200C (27).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.560952
+1200C (28).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.555350
+1200C (29).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.488805
+1200C (3).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.696527
+1200C (30).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.485643
+1200C (31).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.688871
+1200C (32).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.758040
+1200C (33).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.685960
+1200C (34).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.797388
+1200C (35).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.546023
+1200C (36).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.644964
+1200C (37).jpg,hierarchical_average_cosine,n_clusters=4,3,False,True,1200C (37).jpg,1.000000
+1200C (38).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.694236
+1200C (39).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.694615
+1200C (4).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.710566
+1200C (40).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.690236
+1200C (41).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.686987
+1200C (42).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.838763
+1200C (43).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.841947
+1200C (44).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.828931
+1200C (45).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.828520
+1200C (46).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.548221
+1200C (47).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.765583
+1200C (48).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.765247
+1200C (49).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.545423
+1200C (5).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.559337
+1200C (50).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.780717
+1200C (51).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.786895
+1200C (52).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.435814
+1200C (53).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.436804
+1200C (54).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.653742
+1200C (55).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.653688
+1200C (56).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.702965
+1200C (57).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.686725
+1200C (58).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.686985
+1200C (59).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.819734
+1200C (6).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.701365
+1200C (60).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.816920
+1200C (61).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.687733
+1200C (62).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.692315
+1200C (63).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.571309
+1200C (64).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.916459
+1200C (7).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.610933
+1200C (8).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.544094
+1200C (9).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.686011
+600C (1).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.701345
+600C (10).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.618337
+600C (11).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.616337
+600C (12).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.601494
+600C (13).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.646215
+600C (14).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.744777
+600C (15).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.653182
+600C (16).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.864008
+600C (17).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.801846
+600C (18).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.718028
+600C (19).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.713586
+600C (2).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.731162
+600C (20).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.724752
+600C (21).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.532977
+600C (22).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.551052
+600C (23).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.758483
+600C (24).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.757058
+600C (25).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.695229
+600C (26).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.802786
+600C (27).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.800362
+600C (28).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.717102
+600C (29).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.727143
+600C (3).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.666626
+600C (30).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.698601
+600C (31).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.668855
+600C (32).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.682958
+600C (33).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.680439
+600C (34).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.708994
+600C (35).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.704689
+600C (36).jpg,hierarchical_average_cosine,n_clusters=4,1,False,True,600C (36).jpg,1.000000
+600C (37).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.998955
+600C (38).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.869297
+600C (39).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.860159
+600C (4).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.732877
+600C (40).jpg,hierarchical_average_cosine,n_clusters=4,2,False,False,600C (42).jpg,0.998201
+600C (41).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.695460
+600C (42).jpg,hierarchical_average_cosine,n_clusters=4,2,False,True,600C (42).jpg,1.000000
+600C (43).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.657347
+600C (44).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.660467
+600C (45).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.753747
+600C (46).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.759652
+600C (47).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.707976
+600C (48).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.704356
+600C (49).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.739035
+600C (5).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.749218
+600C (50).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.736498
+600C (51).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.747340
+600C (52).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.744841
+600C (53).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.651353
+600C (54).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.657250
+600C (55).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.701472
+600C (56).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.700153
+600C (57).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.730939
+600C (58).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.730088
+600C (59).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.660265
+600C (6).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.673391
+600C (60).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.660707
+600C (61).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.803573
+600C (62).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.802488
+600C (63).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.705326
+600C (64).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.710034
+600C (65).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.736586
+600C (66).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.738068
+600C (67).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.795624
+600C (7).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.693929
+600C (8).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.770782
+600C (9).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.751288
+As-Rolled (1).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.543559
+As-Rolled (10).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.594818
+As-Rolled (11).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.445339
+As-Rolled (12).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.426446
+As-Rolled (13).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.544296
+As-Rolled (14).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.638895
+As-Rolled (15).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.579256
+As-Rolled (16).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.631617
+As-Rolled (17).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.576696
+As-Rolled (18).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.626107
+As-Rolled (19).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.629026
+As-Rolled (2).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.694852
+As-Rolled (20).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.542016
+As-Rolled (21).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.435726
+As-Rolled (22).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.494431
+As-Rolled (23).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.537755
+As-Rolled (24).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.653983
+As-Rolled (25).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.850131
+As-Rolled (26).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.732366
+As-Rolled (27).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.415835
+As-Rolled (28).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.632798
+As-Rolled (29).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.626902
+As-Rolled (3).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.567239
+As-Rolled (30).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.820259
+As-Rolled (31).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.803270
+As-Rolled (32).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.514322
+As-Rolled (33).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.653723
+As-Rolled (34).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.873584
+As-Rolled (35).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.728123
+As-Rolled (36).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.666981
+As-Rolled (37).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.755508
+As-Rolled (38).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.755601
+As-Rolled (39).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.999692
+As-Rolled (4).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.557078
+As-Rolled (40).jpg,hierarchical_average_cosine,n_clusters=4,0,False,True,As-Rolled (40).jpg,1.000000
+As-Rolled (41).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.821947
+As-Rolled (42).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.514928
+As-Rolled (43).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.554084
+As-Rolled (44).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.634296
+As-Rolled (45).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.629814
+As-Rolled (46).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.772729
+As-Rolled (47).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.611394
+As-Rolled (48).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.551346
+As-Rolled (49).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.581053
+As-Rolled (5).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.552233
+As-Rolled (50).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.710900
+As-Rolled (51).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.718672
+As-Rolled (52).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.645547
+As-Rolled (53).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.397807
+As-Rolled (54).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.739732
+As-Rolled (55).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.808383
+As-Rolled (56).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.779950
+As-Rolled (57).jpg,hierarchical_average_cosine,n_clusters=4,1,False,False,600C (36).jpg,0.792786
+As-Rolled (58).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.732302
+As-Rolled (59).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.830962
+As-Rolled (6).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.765640
+As-Rolled (60).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.713347
+As-Rolled (61).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.713134
+As-Rolled (62).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.528025
+As-Rolled (63).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.495389
+As-Rolled (64).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.667097
+As-Rolled (65).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.670804
+As-Rolled (66).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.524589
+As-Rolled (67).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.476010
+As-Rolled (7).jpg,hierarchical_average_cosine,n_clusters=4,3,False,False,1200C (37).jpg,0.764229
+As-Rolled (8).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.556718
+As-Rolled (9).jpg,hierarchical_average_cosine,n_clusters=4,0,False,False,As-Rolled (40).jpg,0.549107
+1200C (1).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.831878
+1200C (10).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.655921
+1200C (11).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.726421
+1200C (12).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.670304
+1200C (13).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.740660
+1200C (14).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.751676
+1200C (15).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.672281
+1200C (16).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.752627
+1200C (17).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.672421
+1200C (18).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.633019
+1200C (19).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.572291
+1200C (2).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.526415
+1200C (20).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.501752
+1200C (21).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.632836
+1200C (22).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.698524
+1200C (23).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.697682
+1200C (24).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.634593
+1200C (25).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.733264
+1200C (26).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.727823
+1200C (27).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.560952
+1200C (28).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.555350
+1200C (29).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.488805
+1200C (3).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.696527
+1200C (30).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.485643
+1200C (31).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.688871
+1200C (32).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.758040
+1200C (33).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.685960
+1200C (34).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.797388
+1200C (35).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.546023
+1200C (36).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.644964
+1200C (37).jpg,hierarchical_average_cosine,n_clusters=5,3,False,True,1200C (37).jpg,1.000000
+1200C (38).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.694236
+1200C (39).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.694615
+1200C (4).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.710566
+1200C (40).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.690236
+1200C (41).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.686987
+1200C (42).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.838763
+1200C (43).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.841947
+1200C (44).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.828931
+1200C (45).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.828520
+1200C (46).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.548221
+1200C (47).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.765583
+1200C (48).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.765247
+1200C (49).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.545423
+1200C (5).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.559337
+1200C (50).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.780717
+1200C (51).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.786895
+1200C (52).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.435814
+1200C (53).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.436804
+1200C (54).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.653742
+1200C (55).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.653688
+1200C (56).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.702965
+1200C (57).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.686725
+1200C (58).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.686985
+1200C (59).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.819734
+1200C (6).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.701365
+1200C (60).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.816920
+1200C (61).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.687733
+1200C (62).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.692315
+1200C (63).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.571309
+1200C (64).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.916459
+1200C (7).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.610933
+1200C (8).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.544094
+1200C (9).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.686011
+600C (1).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.701345
+600C (10).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.618337
+600C (11).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.616337
+600C (12).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.601494
+600C (13).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.646215
+600C (14).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.744777
+600C (15).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.653182
+600C (16).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.864008
+600C (17).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.801846
+600C (18).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.718028
+600C (19).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.713586
+600C (2).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.731162
+600C (20).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.724752
+600C (21).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.532977
+600C (22).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.551052
+600C (23).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.758483
+600C (24).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.757058
+600C (25).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.695229
+600C (26).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.802786
+600C (27).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.800362
+600C (28).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.717102
+600C (29).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.727143
+600C (3).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.666626
+600C (30).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.698601
+600C (31).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.668855
+600C (32).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.682958
+600C (33).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.680439
+600C (34).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.708994
+600C (35).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.704689
+600C (36).jpg,hierarchical_average_cosine,n_clusters=5,1,False,True,600C (36).jpg,1.000000
+600C (37).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.998955
+600C (38).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.869297
+600C (39).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.860159
+600C (4).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.732877
+600C (40).jpg,hierarchical_average_cosine,n_clusters=5,2,False,False,600C (42).jpg,0.998201
+600C (41).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.695460
+600C (42).jpg,hierarchical_average_cosine,n_clusters=5,2,False,True,600C (42).jpg,1.000000
+600C (43).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.657347
+600C (44).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.660467
+600C (45).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.753747
+600C (46).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.759652
+600C (47).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.707976
+600C (48).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.704356
+600C (49).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.739035
+600C (5).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.749218
+600C (50).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.736498
+600C (51).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.747340
+600C (52).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.744841
+600C (53).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.651353
+600C (54).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.657250
+600C (55).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.701472
+600C (56).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.700153
+600C (57).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.730939
+600C (58).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.730088
+600C (59).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.660265
+600C (6).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.673391
+600C (60).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.660707
+600C (61).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.803573
+600C (62).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.802488
+600C (63).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.705326
+600C (64).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.710034
+600C (65).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.736586
+600C (66).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.738068
+600C (67).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.795624
+600C (7).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.693929
+600C (8).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.770782
+600C (9).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.751288
+As-Rolled (1).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.543559
+As-Rolled (10).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.594818
+As-Rolled (11).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.445339
+As-Rolled (12).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.426446
+As-Rolled (13).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.544296
+As-Rolled (14).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.638895
+As-Rolled (15).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.579256
+As-Rolled (16).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.631617
+As-Rolled (17).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.576696
+As-Rolled (18).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.626107
+As-Rolled (19).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.629026
+As-Rolled (2).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.694852
+As-Rolled (20).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.542016
+As-Rolled (21).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.435726
+As-Rolled (22).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.494431
+As-Rolled (23).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.537755
+As-Rolled (24).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.653983
+As-Rolled (25).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.850131
+As-Rolled (26).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.732366
+As-Rolled (27).jpg,hierarchical_average_cosine,n_clusters=5,4,False,True,As-Rolled (27).jpg,1.000000
+As-Rolled (28).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.632798
+As-Rolled (29).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.626902
+As-Rolled (3).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.567239
+As-Rolled (30).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.820259
+As-Rolled (31).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.803270
+As-Rolled (32).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.514322
+As-Rolled (33).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.653723
+As-Rolled (34).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.873584
+As-Rolled (35).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.728123
+As-Rolled (36).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.666981
+As-Rolled (37).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.755508
+As-Rolled (38).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.755601
+As-Rolled (39).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.999692
+As-Rolled (4).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.557078
+As-Rolled (40).jpg,hierarchical_average_cosine,n_clusters=5,0,False,True,As-Rolled (40).jpg,1.000000
+As-Rolled (41).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.821947
+As-Rolled (42).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.514928
+As-Rolled (43).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.554084
+As-Rolled (44).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.634296
+As-Rolled (45).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.629814
+As-Rolled (46).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.772729
+As-Rolled (47).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.611394
+As-Rolled (48).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.551346
+As-Rolled (49).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.581053
+As-Rolled (5).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.552233
+As-Rolled (50).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.710900
+As-Rolled (51).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.718672
+As-Rolled (52).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.645547
+As-Rolled (53).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.397807
+As-Rolled (54).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.739732
+As-Rolled (55).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.808383
+As-Rolled (56).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.779950
+As-Rolled (57).jpg,hierarchical_average_cosine,n_clusters=5,1,False,False,600C (36).jpg,0.792786
+As-Rolled (58).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.732302
+As-Rolled (59).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.830962
+As-Rolled (6).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.765640
+As-Rolled (60).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.713347
+As-Rolled (61).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.713134
+As-Rolled (62).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.528025
+As-Rolled (63).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.495389
+As-Rolled (64).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.667097
+As-Rolled (65).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.670804
+As-Rolled (66).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.524589
+As-Rolled (67).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.476010
+As-Rolled (7).jpg,hierarchical_average_cosine,n_clusters=5,3,False,False,1200C (37).jpg,0.764229
+As-Rolled (8).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.556718
+As-Rolled (9).jpg,hierarchical_average_cosine,n_clusters=5,0,False,False,As-Rolled (40).jpg,0.549107
+1200C (1).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.712653
+1200C (10).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (11).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (12).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (13).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.788906
+1200C (14).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (15).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (16).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (17).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (18).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (19).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (2).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (20).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (21).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (22).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (23).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (24).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (25).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.667474
+1200C (26).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.664630
+1200C (27).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (28).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (29).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (3).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.777797
+1200C (30).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (31).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (32).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (33).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (34).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.722689
+1200C (35).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (36).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (37).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.802786
+1200C (38).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (39).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (4).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.734104
+1200C (40).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (41).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (42).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.672979
+1200C (43).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.677187
+1200C (44).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.633698
+1200C (45).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.633108
+1200C (46).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (47).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.596095
+1200C (48).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.594357
+1200C (49).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (5).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (50).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.658174
+1200C (51).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.775426
+1200C (52).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (53).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (54).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (55).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (56).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (57).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.569928
+1200C (58).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.569633
+1200C (59).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.745028
+1200C (6).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (60).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.739177
+1200C (61).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (62).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (63).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (64).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.744959
+1200C (7).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (8).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+1200C (9).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (1).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (10).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (11).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (12).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (13).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (14).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.836474
+600C (15).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (16).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.504916
+600C (17).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.424734
+600C (18).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (19).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (2).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (20).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (21).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (22).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.823334
+600C (23).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.538143
+600C (24).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.541516
+600C (25).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.380418
+600C (26).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,True,600C (26).jpg,1.000000
+600C (27).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.999555
+600C (28).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.665111
+600C (29).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.530758
+600C (3).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (30).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (31).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (32).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.840213
+600C (33).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.840413
+600C (34).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (35).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (36).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.639410
+600C (37).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.637416
+600C (38).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.478366
+600C (39).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.477985
+600C (4).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (40).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (41).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (42).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (43).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (44).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (45).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.898124
+600C (46).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.899046
+600C (47).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.658163
+600C (48).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.658894
+600C (49).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.587487
+600C (5).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.874929
+600C (50).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.586794
+600C (51).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.825239
+600C (52).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.823443
+600C (53).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.815113
+600C (54).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.825577
+600C (55).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.674711
+600C (56).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.672915
+600C (57).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.620962
+600C (58).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.617361
+600C (59).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (6).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.681831
+600C (60).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (61).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.789273
+600C (62).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.788513
+600C (63).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.775204
+600C (64).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.774185
+600C (65).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (66).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+600C (67).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.697355
+600C (7).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.464224
+600C (8).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.433453
+600C (9).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.829287
+As-Rolled (1).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.862544
+As-Rolled (10).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (11).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (12).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (13).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.815754
+As-Rolled (14).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (15).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (16).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (17).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.775644
+As-Rolled (18).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (19).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (2).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.725121
+As-Rolled (20).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (21).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (22).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (23).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (24).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.780613
+As-Rolled (25).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.434233
+As-Rolled (26).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (27).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (28).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.738013
+As-Rolled (29).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (3).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (30).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.302884
+As-Rolled (31).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.388867
+As-Rolled (32).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (33).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.724988
+As-Rolled (34).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.377564
+As-Rolled (35).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (36).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.492913
+As-Rolled (37).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (38).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (39).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.351799
+As-Rolled (4).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (40).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.354968
+As-Rolled (41).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.420818
+As-Rolled (42).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (43).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (44).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.833674
+As-Rolled (45).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,True,As-Rolled (45).jpg,1.000000
+As-Rolled (46).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.368517
+As-Rolled (47).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (48).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (49).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (5).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (50).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.810083
+As-Rolled (51).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.254613
+As-Rolled (52).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.374801
+As-Rolled (53).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (54).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (55).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.297042
+As-Rolled (56).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (57).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.511457
+As-Rolled (58).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (59).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.301553
+As-Rolled (6).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.660925
+As-Rolled (60).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.392121
+As-Rolled (61).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.401958
+As-Rolled (62).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (63).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (64).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (65).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (66).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (67).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,False,False,As-Rolled (45).jpg,0.792236
+As-Rolled (7).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,False,False,600C (26).jpg,0.662184
+As-Rolled (8).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,
+As-Rolled (9).jpg,hdbscan,min_cluster_size=5;metric=cosine_precomputed,-1,True,False,,

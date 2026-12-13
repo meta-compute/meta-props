@@ -1,0 +1,56 @@
+{
+  "status": "condition_level_numeric_strain_ready",
+  "primary_numeric_target": "approx_fracture_strain_percent",
+  "uts_status": "missing_from_pdf",
+  "compact_arrays": {
+    "condition_id": [
+      "as_rolled",
+      "600C_annealed",
+      "1200C_annealed"
+    ],
+    "process_family": [
+      "as-rolled",
+      "annealed",
+      "annealed"
+    ],
+    "temperature_label": [
+      "RT",
+      "600",
+      "1200"
+    ],
+    "approx_fracture_strain_percent": [
+      35,
+      42,
+      null
+    ],
+    "fracture_type": [
+      "ductile_dimpled",
+      "ductile_dimpled",
+      "brittle_cleavage_mixed"
+    ],
+    "uts_mpa": [
+      null,
+      null,
+      null
+    ]
+  },
+  "n_conditions_with_strain": 2,
+  "n_selected_images_joined": 198,
+  "n_selected_images_with_numeric_strain": 134,
+  "rules": [
+    "Use fracture strain as the available numeric property target (not UTS).",
+    "Values are condition-level and shared across images of that condition.",
+    "1200C currently has fracture_type only; no numeric strain in PDF.",
+    "Do not invent UTS or stress-strain curve points."
+  ],
+  "suggested_model_heads": [
+    "classification: fracture_type or condition/temperature",
+    "regression: approx_fracture_strain_percent (condition-level exploratory)"
+  ],
+  "inputs_ready": {
+    "condition_level_properties": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\gnn_morphology\\outputs\\property_links\\condition_level_properties.csv",
+    "selected_images_with_properties": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\gnn_morphology\\outputs\\property_links\\selected_images_with_properties.csv",
+    "graph_embeddings_index": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\gnn_morphology\\outputs\\training\\graphsage\\graph_embeddings_index.csv",
+    "stress_strain_catalogue": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\gnn_morphology\\data\\audit\\stress_strain\\stress_strain_catalogue.json"
+  }
+}

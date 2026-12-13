@@ -1,0 +1,8 @@
+=== Morphology Learning Summary ===
+Device: cpu
+Images: 32 @ selected scale
+TinyViT: frozen headless tiny_vit_21m_224.in1k
+MLP: test_acc=0.333 macro_f1=0.300 params=180995 time=11.3s
+GraphSAGE: test_acc=0.333 macro_f1=0.278 params=181123 time=12.5s
+Property linking: scaffold_only (condition-level scaffold only)
+Note: without specimen IDs this is exploratory condition distinction.

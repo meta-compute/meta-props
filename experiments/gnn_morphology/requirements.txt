@@ -1,0 +1,10 @@
+numpy
+Pillow
+opencv-python-headless
+PyYAML
+torch
+torchvision
+timm
+scikit-learn
+pypdf
+# GraphSAGE is implemented in pure PyTorch (no torch-geometric required).

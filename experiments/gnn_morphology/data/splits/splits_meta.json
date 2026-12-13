@@ -1,0 +1,29 @@
+{
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "seed": 42,
+  "counts": {
+    "train": {
+      "as_rolled": 48,
+      "600C_annealed": 49,
+      "1200C_annealed": 44
+    },
+    "val": {
+      "as_rolled": 11,
+      "600C_annealed": 9,
+      "1200C_annealed": 10
+    },
+    "test": {
+      "as_rolled": 8,
+      "600C_annealed": 9,
+      "1200C_annealed": 10
+    }
+  },
+  "notes": [
+    "Near-duplicate images share a split group and never cross splits.",
+    "Specimen IDs unavailable; splits are exploratory and condition-stratified only."
+  ]
+}

@@ -1,0 +1,15 @@
+algorithm,parameter,cluster_id,medoid_filename,cluster_size
+hierarchical_average_cosine,n_clusters=3,0,1200C (41).jpg,111
+hierarchical_average_cosine,n_clusters=3,1,600C (42).jpg,7
+hierarchical_average_cosine,n_clusters=3,2,1200C (37).jpg,80
+hierarchical_average_cosine,n_clusters=4,0,As-Rolled (40).jpg,48
+hierarchical_average_cosine,n_clusters=4,1,600C (36).jpg,63
+hierarchical_average_cosine,n_clusters=4,2,600C (42).jpg,7
+hierarchical_average_cosine,n_clusters=4,3,1200C (37).jpg,80
+hierarchical_average_cosine,n_clusters=5,0,As-Rolled (40).jpg,48
+hierarchical_average_cosine,n_clusters=5,1,600C (36).jpg,63
+hierarchical_average_cosine,n_clusters=5,2,600C (42).jpg,7
+hierarchical_average_cosine,n_clusters=5,3,1200C (37).jpg,79
+hierarchical_average_cosine,n_clusters=5,4,As-Rolled (27).jpg,1
+hdbscan,min_cluster_size=5;metric=cosine_precomputed,0,600C (26).jpg,80
+hdbscan,min_cluster_size=5;metric=cosine_precomputed,1,As-Rolled (45).jpg,11

@@ -1,0 +1,88 @@
+{
+  "experiment": 1,
+  "description": "One embedding per original image. Features are the TinyViT backbone representation immediately before head.fc. No logits or class probabilities are stored.",
+  "seed": 42,
+  "device": "cpu",
+  "model": {
+    "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+    "model_name": "tiny_vit_21m_224.in1k",
+    "model_key": "tinyvit_21m",
+    "checkpoint_epoch": 3,
+    "num_classes_in_checkpoint_head": 3,
+    "embedding_dim": 576,
+    "feature": "forward_head(pre_logits=True) after forward_features; head.fc is not applied",
+    "pretrained_imagenet_weights_loaded": false,
+    "weights_updated": false,
+    "device": "cpu"
+  },
+  "preprocessing": {
+    "color": "RGB",
+    "resize": [
+      224,
+      224
+    ],
+    "interpolation": "bilinear",
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "augmentations": "none",
+    "note": "Eval transform from the fine-tune notebook. Condition, scale, and magnification are not model inputs."
+  },
+  "feature_check": {
+    "checked_one_image": true,
+    "pre_logits_dim": 576,
+    "classifier_output_dim": 3,
+    "saved_classifier_outputs": false
+  },
+  "n_metadata_rows_used": 198,
+  "n_embeddings": 198,
+  "embedding_dim": 576,
+  "one_embedding_per_image": true,
+  "crops_used": false,
+  "duplicate_filenames_skipped": [],
+  "missing_images": [],
+  "unlisted_image_files_skipped": [],
+  "failed_images": [],
+  "n_failed": 0,
+  "n_zero_norm_embeddings": 0,
+  "embeddings_npy": {
+    "path": "embeddings.npy",
+    "shape": [
+      2,
+      198,
+      576
+    ],
+    "axis0": {
+      "0": "raw",
+      "1": "l2_normalized"
+    },
+    "also_saved_separately": [
+      "embeddings_raw.npy",
+      "embeddings_l2.npy"
+    ]
+  },
+  "embeddings_csv": "embeddings.csv",
+  "row_order": "metadata.csv order, first occurrence of each filename",
+  "image_source": "images/<filename>. The path column in metadata.csv was not used to open files.",
+  "metadata_linked": true,
+  "metadata_not_used_as_model_input": [
+    "condition",
+    "mag_folder",
+    "scale_folder",
+    "scale_um",
+    "grid_rows",
+    "grid_cols",
+    "num_crops",
+    "status"
+  ],
+  "checkpoint_training_metrics_reported": false,
+  "classification_accuracy_claimed": false,
+  "ground_truth_labels": null
+}

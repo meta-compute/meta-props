@@ -1,0 +1,114 @@
+{
+  "experiment": "3_1",
+  "k": 4,
+  "clustering_rerun": false,
+  "cluster_assignment_source": "outputs/experiment_2/cluster_assignments.csv",
+  "embedding_source": "outputs/experiment_1/embeddings_l2.npy",
+  "medoid_source": "outputs/experiment_2/medoids.csv",
+  "condition_scale_magnification_used_for_selection": false,
+  "cluster_ids_are_morphology_labels": false,
+  "selected_count": 55,
+  "expected_per_cluster": {
+    "medoid": 1,
+    "closest": 10,
+    "diverse": 5
+  },
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "cluster_size": 48,
+      "medoid_filename": "As-Rolled (40).jpg",
+      "closest_count": 10,
+      "diverse_count": 5,
+      "selected_count": 16,
+      "selected_filenames": [
+        "As-Rolled (40).jpg",
+        "As-Rolled (39).jpg",
+        "As-Rolled (34).jpg",
+        "As-Rolled (25).jpg",
+        "As-Rolled (59).jpg",
+        "As-Rolled (41).jpg",
+        "As-Rolled (30).jpg",
+        "As-Rolled (55).jpg",
+        "As-Rolled (31).jpg",
+        "As-Rolled (46).jpg",
+        "As-Rolled (38).jpg",
+        "As-Rolled (21).jpg",
+        "As-Rolled (11).jpg",
+        "As-Rolled (67).jpg",
+        "As-Rolled (10).jpg",
+        "As-Rolled (32).jpg"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "cluster_size": 63,
+      "medoid_filename": "600C (36).jpg",
+      "closest_count": 10,
+      "diverse_count": 5,
+      "selected_count": 16,
+      "selected_filenames": [
+        "600C (36).jpg",
+        "600C (37).jpg",
+        "600C (38).jpg",
+        "600C (16).jpg",
+        "600C (39).jpg",
+        "1200C (43).jpg",
+        "1200C (42).jpg",
+        "1200C (44).jpg",
+        "1200C (45).jpg",
+        "600C (17).jpg",
+        "600C (67).jpg",
+        "1200C (30).jpg",
+        "1200C (35).jpg",
+        "1200C (28).jpg",
+        "1200C (2).jpg",
+        "1200C (20).jpg"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "cluster_size": 7,
+      "medoid_filename": "600C (42).jpg",
+      "closest_count": 6,
+      "diverse_count": 0,
+      "selected_count": 7,
+      "selected_filenames": [
+        "600C (42).jpg",
+        "600C (40).jpg",
+        "600C (4).jpg",
+        "600C (2).jpg",
+        "600C (20).jpg",
+        "600C (18).jpg",
+        "600C (1).jpg"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "cluster_size": 80,
+      "medoid_filename": "1200C (37).jpg",
+      "closest_count": 10,
+      "diverse_count": 5,
+      "selected_count": 16,
+      "selected_filenames": [
+        "1200C (37).jpg",
+        "1200C (64).jpg",
+        "1200C (1).jpg",
+        "1200C (59).jpg",
+        "1200C (60).jpg",
+        "600C (61).jpg",
+        "600C (26).jpg",
+        "600C (62).jpg",
+        "600C (27).jpg",
+        "1200C (34).jpg",
+        "1200C (51).jpg",
+        "As-Rolled (53).jpg",
+        "As-Rolled (27).jpg",
+        "As-Rolled (66).jpg",
+        "1200C (8).jpg",
+        "As-Rolled (43).jpg"
+      ]
+    }
+  ],
+  "disclaimer": "Cluster ids are unsupervised similarity groups and are not morphology classes."
+}
