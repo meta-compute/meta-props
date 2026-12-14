@@ -56,6 +56,8 @@ def set_seeds(seed: int = SEED) -> None:
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
 
 
 def resolve_experiment_dir(explicit: str | Path | None = None) -> Path:
@@ -307,8 +309,19 @@ def resolve_encoder_checkpoint(
     raise FileNotFoundError("No TinyViT checkpoint found (SimSiam adapted or Zenodo).")
 
 
-def load_tinyvit_encoder(checkpoint_path: Path, device: str = "cpu", freeze: bool = True):
+def pick_device(preferred: str | None = None) -> str:
+    """Use CUDA when available (Kaggle GPU). Fall back to CPU otherwise."""
+    if preferred:
+        preferred = str(preferred)
+        if preferred.startswith("cuda") and not torch.cuda.is_available():
+            return "cpu"
+        return preferred
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+
+def load_tinyvit_encoder(checkpoint_path: Path, device: str | None = None, freeze: bool = True):
     """Load TinyViT from SimSiam-adapted or Zenodo checkpoint. Head.fc is unused."""
+    device = pick_device(device)
     model, info = load_frozen_tinyvit(Path(checkpoint_path), device=device)
     if not freeze:
         for parameter in model.parameters():
@@ -317,6 +330,7 @@ def load_tinyvit_encoder(checkpoint_path: Path, device: str = "cpu", freeze: boo
     info["checkpoint_source"] = str(checkpoint_path)
     info["uses_old_brittle_ductile_head"] = False
     info["feature"] = "forward_head(pre_logits=True); classification head bypassed"
+    info["device"] = device
     return model, info
 
 
@@ -927,7 +941,7 @@ def default_config(experiment_dir: Path) -> dict:
     return {
         "experiment": "experiment_5_mil_morphology",
         "seed": SEED,
-        "device": "cpu",
+        "device": pick_device(),
         "grid_rows": 3,
         "grid_cols": 3,
         "image_size": IMAGE_SIZE,

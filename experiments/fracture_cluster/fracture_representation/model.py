@@ -46,8 +46,11 @@ def load_frozen_tinyvit(checkpoint_path: Path = CHECKPOINT, device: str = "cpu")
     """Build the training architecture and load weights. Does not train."""
     import timm
 
-    if device != "cpu":
-        raise ValueError("This experiment runs on CPU only")
+    device = str(device)
+    if device != "cpu" and not device.startswith("cuda"):
+        raise ValueError(f"Unsupported device: {device}. Use 'cpu' or 'cuda'.")
+    if device.startswith("cuda") and not torch.cuda.is_available():
+        raise RuntimeError("CUDA was requested but torch.cuda.is_available() is False")
     if not checkpoint_path.is_file():
         raise FileNotFoundError(checkpoint_path)
 
