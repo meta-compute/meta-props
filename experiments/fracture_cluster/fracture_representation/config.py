@@ -17,6 +17,12 @@ EXPERIMENT_1 = OUTPUTS / "experiment_1"
 EXPERIMENT_2 = OUTPUTS / "experiment_2"
 EXPERIMENT_3_1 = OUTPUTS / "experiment_3_1"
 EXPERIMENT_3_2_SIMSIAM = OUTPUTS / "experiment_3_2_simsiam"
+EXPERIMENT_4_MORPHOLOGY = OUTPUTS / "experiment_4_morphology"
+EXPERIMENT_5_MIL_MORPHOLOGY = OUTPUTS / "experiment_5_mil_morphology"
+MORPHOLOGY_LABELS_CSV = EXPERIMENT_4_MORPHOLOGY / "morphology_labels.csv"
+SIMSIAM_ADAPTED_ENCODER = (
+    EXPERIMENT_3_2_SIMSIAM / "checkpoints" / "adapted_tinyvit_encoder.pth"
+)
 
 SEED = 42
 IMAGE_SIZE = 224

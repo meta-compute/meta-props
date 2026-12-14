@@ -30,5 +30,7 @@
   "minimum_reliable_examples_per_label": 10,
   "class_weighting": "inverse positive/negative ratio",
   "loss": "masked binary cross entropy with logits",
+  "excluded_cluster_ids": [2],
+  "cluster_ids_used_as_labels": false,
   "training_allowed_now": false
 }

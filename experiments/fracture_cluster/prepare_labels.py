@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import csv
+import os
+import shutil
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -13,6 +15,43 @@ from fracture_representation.morphology_classifier import MORPHOLOGY_LABELS
 ROOT = Path(__file__).resolve().parent
 OUTPUT_DIR = ROOT / "outputs" / "experiment_4_morphology"
 IMAGES_DIR = ROOT / "images"
+
+
+def copy_label_images(
+    images_dir: Path,
+    destination: Path,
+    filenames: list[str],
+) -> int:
+    """Copy only CSV-listed originals into a separate labelling folder."""
+    destination.mkdir(parents=True, exist_ok=True)
+    wanted = set(filenames)
+    for old_path in destination.iterdir():
+        if old_path.is_file() and old_path.name not in wanted:
+            old_path.unlink()
+    copied = 0
+    seen = set()
+    for filename in filenames:
+        if filename in seen:
+            continue
+        seen.add(filename)
+        source = images_dir / filename
+        if not source.is_file():
+            raise FileNotFoundError(source)
+        shutil.copy2(source, destination / filename)
+        copied += 1
+    return copied
+
+
+def filter_excluded_clusters(
+    rows: list[dict],
+    excluded: set[int],
+) -> list[dict]:
+    """Return rows whose cluster_id is not excluded."""
+    return [
+        row
+        for row in rows
+        if int(row["cluster_id"]) not in excluded
+    ]
 
 
 def _font(size: int):
@@ -56,7 +95,8 @@ def main() -> dict:
     if not selected_path.is_file():
         raise FileNotFoundError(selected_path)
     with selected_path.open(newline="", encoding="utf-8-sig") as handle:
-        selected_rows = list(csv.DictReader(handle))
+        all_selected_rows = list(csv.DictReader(handle))
+    selected_rows = filter_excluded_clusters(all_selected_rows, excluded={2})
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     label_path = OUTPUT_DIR / "morphology_labels.csv"
@@ -87,10 +127,34 @@ def main() -> dict:
         label_row["comments"] = prior.get("comments", "")
         label_rows.append(label_row)
 
-    with label_path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
-        writer.writeheader()
-        writer.writerows(label_rows)
+    if label_path.is_file():
+        try:
+            with label_path.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.DictWriter(handle, fieldnames=fields)
+                writer.writeheader()
+                writer.writerows(label_rows)
+        except PermissionError:
+            temp_path = label_path.with_suffix(".replacement.csv")
+            with temp_path.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.DictWriter(handle, fieldnames=fields)
+                writer.writeheader()
+                writer.writerows(label_rows)
+            try:
+                os.replace(temp_path, label_path)
+                print(f"Replaced open CSV with cluster_02 rows: {label_path}")
+            except PermissionError:
+                print(f"Preserved existing open CSV: {label_path}")
+    else:
+        with label_path.open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=fields)
+            writer.writeheader()
+            writer.writerows(label_rows)
+
+    label_image_count = copy_label_images(
+        images_dir=IMAGES_DIR,
+        destination=OUTPUT_DIR / "label_images",
+        filenames=[row["filename"] for row in label_rows],
+    )
 
     sheet_dir = OUTPUT_DIR / "contact_sheets"
     all_paths = []
@@ -112,8 +176,14 @@ def main() -> dict:
 
     print(f"Created {label_path}")
     print(f"Rows: {len(label_rows)}")
+    print(f"Copied to label_images/: {label_image_count}")
     print("Morphology fields left empty for manual labelling")
-    return {"label_csv": str(label_path), "row_count": len(label_rows)}
+    return {
+        "label_csv": str(label_path),
+        "row_count": len(label_rows),
+        "label_images": str(OUTPUT_DIR / "label_images"),
+        "label_image_count": label_image_count,
+    }
 
 
 if __name__ == "__main__":

@@ -19,6 +19,9 @@ Use `1` for clearly present, `0` for clearly absent, and `-1` for unclear.
 Leave a field empty when not yet decided. Fill `comments` if needed.
 
 Use `contact_sheets/` to match filenames to images. One row equals one original JOM image.
+The CSV and `label_images/` contain selected images excluding cluster ID 2.
+Cluster 2 is not used for morphology labelling or further classification.
+These are copies only; never move or modify files in `images/`.
 Do not copy K=4 cluster IDs or condition/magnification metadata into labels.
 
 ## Commands

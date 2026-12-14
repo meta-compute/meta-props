@@ -12,6 +12,7 @@ from fracture_representation.morphology_classifier import (
     read_morphology_labels,
     split_by_parent,
 )
+from prepare_labels import copy_label_images, filter_excluded_clusters
 
 
 class DummyEncoder(torch.nn.Module):
@@ -28,6 +29,36 @@ class DummyEncoder(torch.nn.Module):
 
 
 class MorphologyClassifierTests(unittest.TestCase):
+    def test_filter_excluded_clusters_removes_cluster_two(self):
+        rows = [
+            {"filename": "a.jpg", "cluster_id": "0"},
+            {"filename": "b.jpg", "cluster_id": "2"},
+            {"filename": "c.jpg", "cluster_id": "1"},
+        ]
+        kept = filter_excluded_clusters(rows, excluded={2})
+        self.assertEqual([row["filename"] for row in kept], ["a.jpg", "c.jpg"])
+
+    def test_copy_label_images_copies_only_csv_filenames(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            images_dir = root / "images"
+            destination = root / "label_images"
+            images_dir.mkdir()
+            (images_dir / "a.jpg").write_bytes(b"a")
+            (images_dir / "b.jpg").write_bytes(b"b")
+            (images_dir / "unused.jpg").write_bytes(b"x")
+            destination.mkdir()
+            (destination / "unused.jpg").write_bytes(b"old")
+            copied = copy_label_images(
+                images_dir=images_dir,
+                destination=destination,
+                filenames=["a.jpg", "b.jpg"],
+            )
+            self.assertEqual(copied, 2)
+            self.assertTrue((destination / "a.jpg").is_file())
+            self.assertTrue((destination / "b.jpg").is_file())
+            self.assertFalse((destination / "unused.jpg").exists())
+
     def test_masked_bce_ignores_empty_and_minus_one(self):
         logits = torch.tensor([[2.0, -1.0, 1.0], [0.5, 0.5, -0.5]])
         targets = torch.tensor([[1.0, -1.0, 0.0], [0.0, -1.0, -1.0]])
