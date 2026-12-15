@@ -48,6 +48,8 @@ LABEL_CSV_TO_INTERNAL = dict(zip(CSV_VISIBILITY_COLUMNS, MORPHOLOGY_NAMES))
 
 TARGET_BUDGETS = (1, 2, 4, 8, 16, 32)  # plus "all"
 DEFAULT_N_SEEDS = 20
+DEFAULT_TRAIN_SIZE = 0.7
+DEFAULT_VAL_SIZE = 0.1
 DEFAULT_TEST_SIZE = 0.2
 DEFAULT_SPLIT_SEED = 42
 
@@ -364,94 +366,153 @@ def load_feature_cache(output_dir: Path, name: str) -> tuple[np.ndarray, list[di
     return features, meta_rows, info
 
 
+def _binary_partition(
+    indices: np.ndarray,
+    Y: np.ndarray,
+    holdout_size: float,
+    seed: int,
+) -> tuple[np.ndarray, np.ndarray, str]:
+    """Split indices into (keep, holdout) with multilabel-aware stratification."""
+    from sklearn.model_selection import train_test_split
+
+    indices = np.asarray(indices, dtype=np.int64)
+    Y_sub = Y[indices]
+    keep = holdout = None
+    method = "random_shuffle_split_fallback"
+
+    try:
+        from iterstrat.ml_stratifiers import MultilabelStratifiedShuffleSplit
+
+        splitter = MultilabelStratifiedShuffleSplit(
+            n_splits=1, test_size=holdout_size, random_state=seed
+        )
+        keep_local, hold_local = next(splitter.split(np.arange(len(indices)), Y_sub))
+        keep = indices[keep_local]
+        holdout = indices[hold_local]
+        method = "multilabel_stratified_shuffle_split"
+    except Exception:
+        keys = np.asarray(["".join(map(str, row)) for row in Y_sub])
+        uniq, counts = np.unique(keys, return_counts=True)
+        if len(uniq[counts < 2]) == 0 and len(uniq) >= 2:
+            try:
+                keep, holdout = train_test_split(
+                    indices,
+                    test_size=holdout_size,
+                    random_state=seed,
+                    stratify=keys,
+                )
+                method = "sklearn_stratify_label_string"
+            except ValueError:
+                keep = holdout = None
+        if keep is None:
+            keep, holdout = train_test_split(
+                indices, test_size=holdout_size, random_state=seed, stratify=None
+            )
+            method = "random_shuffle_split_fallback"
+
+    return np.asarray(keep, dtype=np.int64), np.asarray(holdout, dtype=np.int64), method
+
+
+def _label_counts_for_indices(Y: np.ndarray, idx: np.ndarray) -> dict:
+    return {
+        name: {
+            "positive": int(Y[idx, i].sum()),
+            "negative": int((Y[idx, i] == 0).sum()),
+        }
+        for i, name in enumerate(MORPHOLOGY_NAMES)
+    }
+
+
 def make_fixed_train_test_split(
     records: list[MultiLabelRow],
+    train_size: float = DEFAULT_TRAIN_SIZE,
+    val_size: float = DEFAULT_VAL_SIZE,
     test_size: float = DEFAULT_TEST_SIZE,
     seed: int = DEFAULT_SPLIT_SEED,
-) -> tuple[np.ndarray, np.ndarray, dict]:
-    """One fixed multilabel-aware 80/20 split reused for all budgets/encoders."""
-    from sklearn.model_selection import train_test_split
+) -> tuple[np.ndarray, np.ndarray, np.ndarray, dict]:
+    """Fixed multilabel-aware 70/10/20 train/val/test split.
+
+    Same splits reused for all budgets/encoders. Val is held out of label-budget
+    training; primary metrics stay on test. Threshold stays 0.5 unless tuned on val.
+    """
+    total = train_size + val_size + test_size
+    if abs(total - 1.0) > 1e-6:
+        raise ValueError(f"train+val+test must sum to 1.0, got {total}")
 
     Y = label_matrix(records)
     indices = np.arange(len(records))
     info: dict = {
+        "train_size": train_size,
+        "val_size": val_size,
         "test_size": test_size,
         "seed": seed,
         "n_total": len(records),
     }
 
-    train_idx = val_idx = None
-    try:
-        from iterstrat.ml_stratifiers import MultilabelStratifiedShuffleSplit
-
-        splitter = MultilabelStratifiedShuffleSplit(
-            n_splits=1, test_size=test_size, random_state=seed
-        )
-        train_idx, val_idx = next(splitter.split(indices, Y))
-        info["method"] = "multilabel_stratified_shuffle_split"
-    except Exception as exc:
-        info["multilabel_stratifier_error"] = f"{type(exc).__name__}: {exc}"
-        # Fallback: stratify on joint label-string when unique combos allow it
-        keys = np.asarray(["".join(map(str, row)) for row in Y])
-        uniq, counts = np.unique(keys, return_counts=True)
-        rare = uniq[counts < 2]
-        if len(rare) == 0 and len(uniq) >= 2:
-            try:
-                train_idx, val_idx = train_test_split(
-                    indices, test_size=test_size, random_state=seed, stratify=keys
-                )
-                info["method"] = "sklearn_stratify_label_string"
-            except ValueError as inner:
-                info["label_string_stratify_error"] = f"{type(inner).__name__}: {inner}"
-
-        if train_idx is None:
-            train_idx, val_idx = train_test_split(
-                indices, test_size=test_size, random_state=seed, stratify=None
-            )
-            info["method"] = "random_shuffle_split_fallback"
-            info["limitation"] = (
-                "Multilabel stratification unavailable; used unstratified "
-                "train_test_split. Test set is still fixed across all runs."
-            )
+    # Step 1: carve test (20%) from all.
+    rest_idx, test_idx, method_test = _binary_partition(
+        indices, Y, holdout_size=test_size, seed=seed
+    )
+    # Step 2: from remaining (~80%), carve val so overall val ≈ 10%.
+    val_fraction_of_rest = val_size / (train_size + val_size)
+    train_idx, val_idx, method_val = _binary_partition(
+        rest_idx, Y, holdout_size=val_fraction_of_rest, seed=seed + 1
+    )
 
     train_idx = np.asarray(train_idx, dtype=np.int64)
     val_idx = np.asarray(val_idx, dtype=np.int64)
-    if set(train_idx) & set(val_idx):
-        raise RuntimeError("Train/test leakage: overlapping indices")
-    if len(train_idx) + len(val_idx) != len(records):
+    test_idx = np.asarray(test_idx, dtype=np.int64)
+
+    sets = [set(map(int, train_idx)), set(map(int, val_idx)), set(map(int, test_idx))]
+    if sets[0] & sets[1] or sets[0] & sets[2] or sets[1] & sets[2]:
+        raise RuntimeError("Train/val/test leakage: overlapping indices")
+    if len(train_idx) + len(val_idx) + len(test_idx) != len(records):
         raise RuntimeError("Split does not cover all images")
 
+    methods = {method_test, method_val}
+    if methods == {"multilabel_stratified_shuffle_split"}:
+        info["method"] = "multilabel_stratified_70_10_20"
+    elif "random_shuffle_split_fallback" in methods:
+        info["method"] = "random_shuffle_70_10_20_fallback"
+        info["limitation"] = (
+            "Multilabel stratification unavailable or unstable; used unstratified "
+            "splits. Train/val/test sets are still fixed across all runs."
+        )
+    else:
+        info["method"] = "label_string_or_mixed_70_10_20"
+    info["method_test_step"] = method_test
+    info["method_val_step"] = method_val
+
     info["n_train"] = int(len(train_idx))
-    info["n_test"] = int(len(val_idx))
-    info["train_label_counts"] = {
-        name: {
-            "positive": int(Y[train_idx, i].sum()),
-            "negative": int((Y[train_idx, i] == 0).sum()),
-        }
-        for i, name in enumerate(MORPHOLOGY_NAMES)
-    }
-    info["test_label_counts"] = {
-        name: {
-            "positive": int(Y[val_idx, i].sum()),
-            "negative": int((Y[val_idx, i] == 0).sum()),
-        }
-        for i, name in enumerate(MORPHOLOGY_NAMES)
-    }
-    return train_idx, val_idx, info
+    info["n_val"] = int(len(val_idx))
+    info["n_test"] = int(len(test_idx))
+    info["train_label_counts"] = _label_counts_for_indices(Y, train_idx)
+    info["val_label_counts"] = _label_counts_for_indices(Y, val_idx)
+    info["test_label_counts"] = _label_counts_for_indices(Y, test_idx)
+    return train_idx, val_idx, test_idx, info
 
 
 def save_split_manifest(
     output_dir: Path,
     records: list[MultiLabelRow],
     train_idx: np.ndarray,
+    val_idx: np.ndarray,
     test_idx: np.ndarray,
     split_info: dict,
 ) -> Path:
     path = Path(output_dir) / "split_manifest.csv"
+    train_set = set(map(int, train_idx))
+    val_set = set(map(int, val_idx))
+    test_set = set(map(int, test_idx))
     rows = []
     for i, row in enumerate(records):
-        split = "train" if i in set(map(int, train_idx)) else "test"
-        if i not in set(map(int, train_idx)) and i not in set(map(int, test_idx)):
+        if i in train_set:
+            split = "train"
+        elif i in val_set:
+            split = "val"
+        elif i in test_set:
+            split = "test"
+        else:
             raise RuntimeError(f"Index {i} missing from split")
         item = {
             "sample_id": row.sample_id,
@@ -1106,8 +1167,10 @@ def write_results_summary(
         "## Split",
         "",
         f"- Method: `{split_info.get('method')}`",
-        f"- Train: {split_info.get('n_train')} | Test: {split_info.get('n_test')}",
+        f"- Train: {split_info.get('n_train')} | Val: {split_info.get('n_val')} | "
+        f"Test: {split_info.get('n_test')} (70:10:20)",
         f"- Train counts: `{json.dumps(split_info.get('train_label_counts'))}`",
+        f"- Val counts: `{json.dumps(split_info.get('val_label_counts'))}`",
         f"- Test counts: `{json.dumps(split_info.get('test_label_counts'))}`",
         "",
         "## Encoders / features",
@@ -1158,6 +1221,8 @@ def default_nanowire_config(experiment_dir: Path) -> dict:
         ),
         "images_dir": str(experiment_dir / "images"),
         "expected_count": 198,
+        "train_size": DEFAULT_TRAIN_SIZE,
+        "val_size": DEFAULT_VAL_SIZE,
         "test_size": DEFAULT_TEST_SIZE,
         "split_seed": DEFAULT_SPLIT_SEED,
         "n_seeds": DEFAULT_N_SEEDS,
