@@ -814,6 +814,9 @@ def run_label_efficiency(
 def aggregate_metrics(per_seed_rows: list[dict], macro_rows: list[dict]) -> list[dict]:
     rows: list[dict] = []
 
+    def _budget_sort_key(budget):
+        return (0, int(budget)) if str(budget).isdigit() else (1, 0)
+
     def _agg(group: list[dict], keys: list[str]) -> dict:
         out = {}
         for key in keys:
@@ -835,7 +838,10 @@ def aggregate_metrics(per_seed_rows: list[dict], macro_rows: list[dict]) -> list
     buckets: dict[tuple, list] = defaultdict(list)
     for row in per_seed_rows:
         buckets[(row["encoder"], row["morphology"], row["budget"])].append(row)
-    for (encoder, morphology, budget), group in sorted(buckets.items()):
+    for (encoder, morphology, budget), group in sorted(
+        buckets.items(),
+        key=lambda item: (item[0][0], item[0][1], _budget_sort_key(item[0][2])),
+    ):
         rows.append(
             {
                 "level": "per_morphology",
@@ -852,7 +858,10 @@ def aggregate_metrics(per_seed_rows: list[dict], macro_rows: list[dict]) -> list
     macro_buckets: dict[tuple, list] = defaultdict(list)
     for row in macro_rows:
         macro_buckets[(row["encoder"], row["budget"])].append(row)
-    for (encoder, budget), group in sorted(macro_buckets.items()):
+    for (encoder, budget), group in sorted(
+        macro_buckets.items(),
+        key=lambda item: (item[0][0], _budget_sort_key(item[0][1])),
+    ):
         rows.append(
             {
                 "level": "macro",
