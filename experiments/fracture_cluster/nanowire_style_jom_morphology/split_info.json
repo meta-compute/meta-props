@@ -1,0 +1,68 @@
+{
+  "train_size": 0.7,
+  "val_size": 0.1,
+  "test_size": 0.2,
+  "seed": 42,
+  "n_total": 198,
+  "method": "random_shuffle_70_10_20_fallback",
+  "limitation": "Multilabel stratification unavailable or unstable; used unstratified splits. Train/val/test sets are still fixed across all runs.",
+  "method_test_step": "random_shuffle_split_fallback",
+  "method_val_step": "sklearn_stratify_label_string",
+  "n_train": 138,
+  "n_val": 20,
+  "n_test": 40,
+  "train_label_counts": {
+    "dimple": {
+      "positive": 51,
+      "negative": 87
+    },
+    "faceted": {
+      "positive": 52,
+      "negative": 86
+    },
+    "intergranular": {
+      "positive": 27,
+      "negative": 111
+    },
+    "tear": {
+      "positive": 64,
+      "negative": 74
+    }
+  },
+  "val_label_counts": {
+    "dimple": {
+      "positive": 7,
+      "negative": 13
+    },
+    "faceted": {
+      "positive": 7,
+      "negative": 13
+    },
+    "intergranular": {
+      "positive": 4,
+      "negative": 16
+    },
+    "tear": {
+      "positive": 9,
+      "negative": 11
+    }
+  },
+  "test_label_counts": {
+    "dimple": {
+      "positive": 21,
+      "negative": 19
+    },
+    "faceted": {
+      "positive": 13,
+      "negative": 27
+    },
+    "intergranular": {
+      "positive": 3,
+      "negative": 37
+    },
+    "tear": {
+      "positive": 20,
+      "negative": 20
+    }
+  }
+}

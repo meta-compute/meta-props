@@ -1,0 +1,197 @@
+{
+  "threshold": 0.5,
+  "n_images": 43,
+  "per_label": {
+    "dimple": {
+      "precision": 0.8,
+      "recall": 0.7142857142857143,
+      "f1": 0.7547169811320755,
+      "support_positive": 28,
+      "support_negative": 15,
+      "confusion_matrix": [
+        [
+          10,
+          5
+        ],
+        [
+          8,
+          20
+        ]
+      ],
+      "roc_auc": 0.7904761904761904,
+      "average_precision": 0.9040716163010892,
+      "metric_note": null
+    },
+    "faceted": {
+      "precision": 0.4117647058823529,
+      "recall": 0.7777777777777778,
+      "f1": 0.5384615384615384,
+      "support_positive": 9,
+      "support_negative": 34,
+      "confusion_matrix": [
+        [
+          24,
+          10
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "roc_auc": 0.7549019607843137,
+      "average_precision": 0.547383135084748,
+      "metric_note": null
+    },
+    "inter_granular": {
+      "precision": 0.4666666666666667,
+      "recall": 0.5,
+      "f1": 0.4827586206896552,
+      "support_positive": 14,
+      "support_negative": 29,
+      "confusion_matrix": [
+        [
+          21,
+          8
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "roc_auc": 0.7807881773399015,
+      "average_precision": 0.6132788801325952,
+      "metric_note": null
+    },
+    "tear": {
+      "precision": 0.36363636363636365,
+      "recall": 0.7272727272727273,
+      "f1": 0.48484848484848486,
+      "support_positive": 11,
+      "support_negative": 32,
+      "confusion_matrix": [
+        [
+          18,
+          14
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "roc_auc": 0.7301136363636364,
+      "average_precision": 0.592571350218409,
+      "metric_note": null
+    }
+  },
+  "macro_f1": 0.5651964062829385,
+  "micro_f1": 0.5957446808510638,
+  "fold_method": "group_kfold_parent_index",
+  "n_folds": 5,
+  "fold_label_distributions": [
+    {
+      "fold": 1,
+      "n_train": 34,
+      "n_val": 9,
+      "train_dimple_pos": 21,
+      "train_dimple_neg": 13,
+      "val_dimple_pos": 7,
+      "val_dimple_neg": 2,
+      "train_faceted_pos": 8,
+      "train_faceted_neg": 26,
+      "val_faceted_pos": 1,
+      "val_faceted_neg": 8,
+      "train_inter_granular_pos": 12,
+      "train_inter_granular_neg": 22,
+      "val_inter_granular_pos": 2,
+      "val_inter_granular_neg": 7,
+      "train_tear_pos": 8,
+      "train_tear_neg": 26,
+      "val_tear_pos": 3,
+      "val_tear_neg": 6
+    },
+    {
+      "fold": 2,
+      "n_train": 34,
+      "n_val": 9,
+      "train_dimple_pos": 23,
+      "train_dimple_neg": 11,
+      "val_dimple_pos": 5,
+      "val_dimple_neg": 4,
+      "train_faceted_pos": 6,
+      "train_faceted_neg": 28,
+      "val_faceted_pos": 3,
+      "val_faceted_neg": 6,
+      "train_inter_granular_pos": 12,
+      "train_inter_granular_neg": 22,
+      "val_inter_granular_pos": 2,
+      "val_inter_granular_neg": 7,
+      "train_tear_pos": 8,
+      "train_tear_neg": 26,
+      "val_tear_pos": 3,
+      "val_tear_neg": 6
+    },
+    {
+      "fold": 3,
+      "n_train": 34,
+      "n_val": 9,
+      "train_dimple_pos": 22,
+      "train_dimple_neg": 12,
+      "val_dimple_pos": 6,
+      "val_dimple_neg": 3,
+      "train_faceted_pos": 7,
+      "train_faceted_neg": 27,
+      "val_faceted_pos": 2,
+      "val_faceted_neg": 7,
+      "train_inter_granular_pos": 9,
+      "train_inter_granular_neg": 25,
+      "val_inter_granular_pos": 5,
+      "val_inter_granular_neg": 4,
+      "train_tear_pos": 9,
+      "train_tear_neg": 25,
+      "val_tear_pos": 2,
+      "val_tear_neg": 7
+    },
+    {
+      "fold": 4,
+      "n_train": 35,
+      "n_val": 8,
+      "train_dimple_pos": 21,
+      "train_dimple_neg": 14,
+      "val_dimple_pos": 7,
+      "val_dimple_neg": 1,
+      "train_faceted_pos": 9,
+      "train_faceted_neg": 26,
+      "val_faceted_pos": 0,
+      "val_faceted_neg": 8,
+      "train_inter_granular_pos": 12,
+      "train_inter_granular_neg": 23,
+      "val_inter_granular_pos": 2,
+      "val_inter_granular_neg": 6,
+      "train_tear_pos": 10,
+      "train_tear_neg": 25,
+      "val_tear_pos": 1,
+      "val_tear_neg": 7
+    },
+    {
+      "fold": 5,
+      "n_train": 35,
+      "n_val": 8,
+      "train_dimple_pos": 25,
+      "train_dimple_neg": 10,
+      "val_dimple_pos": 3,
+      "val_dimple_neg": 5,
+      "train_faceted_pos": 6,
+      "train_faceted_neg": 29,
+      "val_faceted_pos": 3,
+      "val_faceted_neg": 5,
+      "train_inter_granular_pos": 11,
+      "train_inter_granular_neg": 24,
+      "val_inter_granular_pos": 3,
+      "val_inter_granular_neg": 5,
+      "train_tear_pos": 9,
+      "train_tear_neg": 26,
+      "val_tear_pos": 2,
+      "val_tear_neg": 6
+    }
+  ]
+}

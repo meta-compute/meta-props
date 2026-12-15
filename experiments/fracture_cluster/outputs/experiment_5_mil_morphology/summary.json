@@ -1,0 +1,12 @@
+{
+  "experiment": "experiment_5_mil_morphology",
+  "n_labelled_parents": 43,
+  "n_jom_predicted": 198,
+  "encoder_checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_3_2_simsiam/checkpoints/adapted_tinyvit_encoder.pth",
+  "fold_method": "group_kfold_parent_index",
+  "overall_macro_f1": 0.5651964062829385,
+  "overall_micro_f1": 0.5957446808510638,
+  "output_dir": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_5_mil_morphology",
+  "ground_truth_csv_unchanged": true,
+  "original_images_unchanged": true
+}

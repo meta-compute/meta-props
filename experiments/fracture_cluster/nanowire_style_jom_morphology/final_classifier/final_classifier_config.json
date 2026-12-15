@@ -1,0 +1,36 @@
+{
+  "encoder_name": "simsiam_adapted",
+  "encoder_checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_3_2_simsiam/checkpoints/adapted_tinyvit_encoder.pth",
+  "n_train_images": 198,
+  "uses_all_198_labels": true,
+  "held_out_test": false,
+  "warning": "Training performance on these 198 images is NOT test performance. Do not report train metrics as generalization.",
+  "morphology_label_names": [
+    "dimple",
+    "faceted",
+    "intergranular",
+    "tear"
+  ],
+  "decision_threshold": 0.5,
+  "classifier": "MultiOutputClassifier(LogisticRegression L2 balanced)",
+  "C": 1.0,
+  "feature_dim": 576,
+  "preprocessing": {
+    "resize": [
+      224,
+      224
+    ],
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "scaler": "StandardScaler fit on all 198"
+  },
+  "transductive_note": "The SimSiam encoder was adapted on all 198 unlabelled JOM images. Held-out classifier test images were already seen during self-supervised adaptation. This is TRANSDUCTIVE domain adaptation, not a fully inductive test. A strict inductive redo would re-run SimSiam without test images."
+}

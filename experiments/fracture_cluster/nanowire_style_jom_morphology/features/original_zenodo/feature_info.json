@@ -1,0 +1,47 @@
+{
+  "name": "original_zenodo",
+  "n_images": 198,
+  "feature_dim": 576,
+  "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/models/tinyvit_21m_finetune_best.pth",
+  "encoder_info": {
+    "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/models/tinyvit_21m_finetune_best.pth",
+    "model_name": "tiny_vit_21m_224.in1k",
+    "model_key": "tinyvit_21m",
+    "checkpoint_epoch": 3,
+    "num_classes_in_checkpoint_head": 3,
+    "embedding_dim": 576,
+    "feature": "backbone forward_head(pre_logits=True); classification head and SimSiam proj/pred heads bypassed",
+    "pretrained_imagenet_weights_loaded": false,
+    "weights_updated": false,
+    "device": "cuda",
+    "checkpoint_source": "/kaggle/working/meta-props/experiments/fracture_cluster/models/tinyvit_21m_finetune_best.pth",
+    "frozen": true,
+    "n_parameters": 20623299,
+    "n_trainable_parameters": 0,
+    "uses_old_brittle_ductile_head": false,
+    "uses_simsiam_projection_head": false,
+    "uses_simsiam_prediction_head": false,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "load_strict": true
+  },
+  "preprocessing": {
+    "resize": [
+      224,
+      224
+    ],
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "color": "RGB",
+    "patches_used": false
+  },
+  "transductive_note": null
+}
