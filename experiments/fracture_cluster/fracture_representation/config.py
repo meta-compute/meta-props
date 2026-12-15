@@ -19,7 +19,12 @@ EXPERIMENT_3_1 = OUTPUTS / "experiment_3_1"
 EXPERIMENT_3_2_SIMSIAM = OUTPUTS / "experiment_3_2_simsiam"
 EXPERIMENT_4_MORPHOLOGY = OUTPUTS / "experiment_4_morphology"
 EXPERIMENT_5_MIL_MORPHOLOGY = OUTPUTS / "experiment_5_mil_morphology"
+EXPERIMENT_6_FEWSHOT_LINEAR_PROBE = OUTPUTS / "experiment_6_fewshot_linear_probe"
+NANOWIRE_STYLE_JOM_MORPHOLOGY = ROOT / "nanowire_style_jom_morphology"
 MORPHOLOGY_LABELS_CSV = EXPERIMENT_4_MORPHOLOGY / "morphology_labels.csv"
+PRELIMINARY_DOMINANT_ANNOTATIONS_CSV = (
+    ROOT / "JOM_all_198_preliminary_morphology_annotations.csv"
+)
 SIMSIAM_ADAPTED_ENCODER = (
     EXPERIMENT_3_2_SIMSIAM / "checkpoints" / "adapted_tinyvit_encoder.pth"
 )
