@@ -1,0 +1,13 @@
+split,label,n_positive,n_negative,n_total
+train,dimple,51,87,138
+train,faceted,52,86,138
+train,intergranular,27,111,138
+train,tear,64,74,138
+val,dimple,7,13,20
+val,faceted,7,13,20
+val,intergranular,4,16,20
+val,tear,9,11,20
+test,dimple,21,19,40
+test,faceted,13,27,40
+test,intergranular,3,37,40
+test,tear,20,20,40

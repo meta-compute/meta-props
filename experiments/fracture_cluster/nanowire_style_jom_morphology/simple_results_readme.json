@@ -1,0 +1,35 @@
+{
+  "protocol": "Train on all train-split labels (no few-shot budget). Predict held-out test. Val unused.",
+  "threshold": 0.5,
+  "classifier": "MultiOutput LogisticRegression (L2, class_weight=balanced) + StandardScaler",
+  "files": {
+    "class_counts_per_label": "class_counts_per_label.csv",
+    "simple_metrics": "simple_metrics.csv",
+    "test_predictions_vs_actual": "test_predictions_vs_actual.csv",
+    "test_predictions_vs_actual_wide": "test_predictions_vs_actual_wide.csv"
+  },
+  "metrics": [
+    {
+      "encoder": "original_zenodo",
+      "n_train": 138,
+      "n_val_held_out": 20,
+      "n_test": 40,
+      "macro_f1_avg": 0.5704,
+      "f1_dimple": 0.8,
+      "f1_faceted": 0.3636,
+      "f1_intergranular": 0.4,
+      "f1_tear": 0.7179
+    },
+    {
+      "encoder": "simsiam_adapted",
+      "n_train": 138,
+      "n_val_held_out": 20,
+      "n_test": 40,
+      "macro_f1_avg": 0.5241,
+      "f1_dimple": 0.7,
+      "f1_faceted": 0.3478,
+      "f1_intergranular": 0.4,
+      "f1_tear": 0.6486
+    }
+  ]
+}

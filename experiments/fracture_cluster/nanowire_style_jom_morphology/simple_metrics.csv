@@ -1,0 +1,3 @@
+encoder,n_train,n_val_held_out,n_test,macro_f1_avg,f1_dimple,f1_faceted,f1_intergranular,f1_tear
+original_zenodo,138,20,40,0.5704,0.8,0.3636,0.4,0.7179
+simsiam_adapted,138,20,40,0.5241,0.7,0.3478,0.4,0.6486
