@@ -1,0 +1,36 @@
+{
+  "n_labelled": 43,
+  "label_names": [
+    "dimple",
+    "faceted",
+    "intergranular",
+    "tear"
+  ],
+  "csv_label_columns": [
+    "dimple",
+    "faceted",
+    "inter-granular",
+    "tear"
+  ],
+  "label_counts": {
+    "dimple": {
+      "positive": 28,
+      "negative": 15
+    },
+    "faceted": {
+      "positive": 9,
+      "negative": 34
+    },
+    "intergranular": {
+      "positive": 14,
+      "negative": 29
+    },
+    "tear": {
+      "positive": 11,
+      "negative": 32
+    }
+  },
+  "mutually_exclusive": false,
+  "annotation_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_4_morphology\\morphology_labels.csv",
+  "missing_values_converted_to_zero": false
+}

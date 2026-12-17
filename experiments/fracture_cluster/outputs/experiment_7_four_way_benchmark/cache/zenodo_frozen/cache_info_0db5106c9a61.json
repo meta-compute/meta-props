@@ -1,0 +1,46 @@
+{
+  "name": "zenodo_frozen",
+  "fingerprint": "0db5106c9a61",
+  "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+  "n_images": 198,
+  "embedding_dim": 576,
+  "preprocessing": {
+    "patch_size": 224,
+    "banner_mode": "fixed_bottom_px",
+    "banner_bottom_px": 96,
+    "dark_frac_threshold": 0.35,
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resize_original_to_224": false
+  },
+  "encoder_info": {
+    "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+    "model_name": "tiny_vit_21m_224.in1k",
+    "model_key": "tinyvit_21m",
+    "checkpoint_epoch": 3,
+    "num_classes_in_checkpoint_head": 3,
+    "embedding_dim": 576,
+    "feature": "forward_features \u2192 forward_head(pre_logits=True)",
+    "pretrained_imagenet_weights_loaded": false,
+    "weights_updated": false,
+    "device": "cpu",
+    "uses_old_brittle_ductile_head": false,
+    "uses_simsiam_projection_head": false,
+    "uses_simsiam_prediction_head": false,
+    "n_parameters": 20623299,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "load_strict": true
+  },
+  "image_embeddings_npy": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\cache\\zenodo_frozen\\image_embeddings_0db5106c9a61.npy",
+  "image_meta_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\cache\\zenodo_frozen\\image_meta_0db5106c9a61.csv",
+  "aggregation": "mean pool over non-overlapping 224 patches"
+}

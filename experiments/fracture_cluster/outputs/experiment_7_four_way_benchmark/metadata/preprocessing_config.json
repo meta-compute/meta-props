@@ -1,0 +1,13 @@
+{
+  "patch_size": 224,
+  "banner_mode": "fixed_bottom_px",
+  "banner_bottom_px": 96,
+  "dark_frac_threshold": 0.35,
+  "incomplete_patches": "discarded",
+  "resize_original_to_224": false,
+  "n_images": 198,
+  "n_patches": 4752,
+  "save_patches": false,
+  "manifest_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\metadata\\image_to_patch_manifest.csv",
+  "banner_report_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\metadata\\banner_crop_report.csv"
+}

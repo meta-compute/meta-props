@@ -1,0 +1,86 @@
+{
+  "threshold": 0.5,
+  "macro_f1": 0.7333333333333333,
+  "micro_f1": 0.7586206896551724,
+  "hamming_loss": 0.19444444444444445,
+  "macro_average_precision": 0.8941666666666668,
+  "per_label": {
+    "dimple": {
+      "available": true,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "average_precision": 1.0,
+      "roc_auc": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "tn": 3,
+      "fn": 2,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 0,
+        "fn": 2,
+        "tp": 4
+      },
+      "note": null
+    },
+    "faceted": {
+      "available": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "average_precision": 1.0,
+      "roc_auc": 1.0,
+      "tp": 2,
+      "fp": 2,
+      "tn": 5,
+      "fn": 0,
+      "confusion_matrix": {
+        "tn": 5,
+        "fp": 2,
+        "fn": 0,
+        "tp": 2
+      },
+      "note": null
+    },
+    "intergranular": {
+      "available": true,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "average_precision": 0.8766666666666667,
+      "roc_auc": 0.85,
+      "tp": 4,
+      "fp": 1,
+      "tn": 3,
+      "fn": 1,
+      "confusion_matrix": {
+        "tn": 3,
+        "fp": 1,
+        "fn": 1,
+        "tp": 4
+      },
+      "note": null
+    },
+    "tear": {
+      "available": true,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "average_precision": 0.7,
+      "roc_auc": 0.7857142857142857,
+      "tp": 1,
+      "fp": 0,
+      "tn": 7,
+      "fn": 1,
+      "confusion_matrix": {
+        "tn": 7,
+        "fp": 0,
+        "fn": 1,
+        "tp": 1
+      },
+      "note": null
+    }
+  },
+  "n_images": 9
+}

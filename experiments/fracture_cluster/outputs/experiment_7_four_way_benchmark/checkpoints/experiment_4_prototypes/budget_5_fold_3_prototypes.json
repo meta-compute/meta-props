@@ -1,0 +1,30 @@
+{
+  "dimple": {
+    "label": "dimple",
+    "n_pos": 7,
+    "n_neg": 8,
+    "available": true,
+    "unavailable_reason": null
+  },
+  "faceted": {
+    "label": "faceted",
+    "n_pos": 7,
+    "n_neg": 8,
+    "available": true,
+    "unavailable_reason": null
+  },
+  "intergranular": {
+    "label": "intergranular",
+    "n_pos": 6,
+    "n_neg": 9,
+    "available": true,
+    "unavailable_reason": null
+  },
+  "tear": {
+    "label": "tear",
+    "n_pos": 5,
+    "n_neg": 10,
+    "available": true,
+    "unavailable_reason": null
+  }
+}

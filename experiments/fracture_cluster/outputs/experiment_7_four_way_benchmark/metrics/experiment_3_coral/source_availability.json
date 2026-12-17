@@ -1,0 +1,5 @@
+{
+  "available": false,
+  "reason": "No Zenodo source SEM images or source embedding cache configured. Set cfg['coral_source_embeddings_npy'] to a (N, D) .npy of features extracted with the same TinyViT + preprocessing. Refusing to fabricate source statistics or substitute target stats.",
+  "path": null
+}

@@ -1,0 +1,55 @@
+{
+  "experiment": "3_2_simsiam_inductive_retrain",
+  "seed": 42,
+  "device": "cpu",
+  "n_train_images": 138,
+  "split_counts": {
+    "train": 138,
+    "val": 20,
+    "test": 40
+  },
+  "split_manifest": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\nanowire_style_jom_morphology\\split_manifest.csv",
+  "batch_size": 8,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 50,
+  "warmup_epochs": 5,
+  "scheduler": "linear_warmup_then_cosine",
+  "snapshot_every_epochs": 5,
+  "checkpoint_selection": "final_epoch; periodic snapshots retained",
+  "source_checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+  "model_name": "tiny_vit_21m_224.in1k",
+  "embedding_dim": 576,
+  "projection_dim": 512,
+  "prediction_dim": 512,
+  "augmentations": [
+    "RGB",
+    "random resized crop scale 0.85-1.0, aspect ratio 0.9-1.1",
+    "horizontal flip p=0.5",
+    "vertical flip p=0.15",
+    "rotation +/-5 degrees",
+    "brightness 0.05",
+    "contrast 0.05",
+    "mild Gaussian blur kernel 3, p=0.1"
+  ],
+  "preprocessing": {
+    "resize": [
+      224,
+      224
+    ],
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "labels_used": false,
+  "cluster_ids_used_as_labels": false,
+  "validation_or_test_used_for_ssl": false,
+  "ema_target_used": false
+}

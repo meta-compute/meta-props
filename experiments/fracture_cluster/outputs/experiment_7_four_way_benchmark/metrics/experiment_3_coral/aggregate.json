@@ -1,0 +1,13 @@
+{
+  "status": "blocked_missing_source",
+  "note": "No Zenodo source SEM images or source embedding cache configured. Set cfg['coral_source_embeddings_npy'] to a (N, D) .npy of features extracted with the same TinyViT + preprocessing. Refusing to fabricate source statistics or substitute target stats.",
+  "n_folds": 0,
+  "macro_f1_mean": null,
+  "macro_f1_std": null,
+  "micro_f1_mean": null,
+  "micro_f1_std": null,
+  "macro_average_precision_mean": null,
+  "macro_average_precision_std": null,
+  "hamming_loss_mean": null,
+  "per_label": {}
+}
