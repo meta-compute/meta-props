@@ -122,11 +122,14 @@ def adapt_barlow_twins_fold(
     checkpoint_out: Path,
     cfg: dict,
 ) -> dict:
-    """Fold-specific SSL: train patches only; val images excluded from adaptation."""
-    device = pick_device(cfg.get("feature_device", "cpu"))
+    """SSL on train patches only; held-out images excluded from adaptation.
+
+    Uses GPU when available (cfg['ssl_device'] or pick_device()).
+    """
+    device = pick_device(cfg.get("ssl_device") or cfg.get("feature_device"))
+    print(f"  barlow device: {device}", flush=True)
     if device.startswith("cuda"):
-        # Spec: CPU adaptation preferred
-        device = "cpu"
+        print(f"  barlow gpu: {torch.cuda.get_device_name(0)}", flush=True)
 
     extractor = TinyViTFeatureExtractor(zenodo_checkpoint, device=device)
     info = extractor.load_checkpoint()
@@ -152,19 +155,28 @@ def adapt_barlow_twins_fold(
     ssl_train = [train_patches[i] for i in range(len(train_patches)) if i not in val_idx]
     ssl_val = [train_patches[i] for i in val_idx]
 
+    batch_size = int(cfg.get("barlow_batch_size", 8))
+    if device.startswith("cuda"):
+        batch_size = max(batch_size, int(cfg.get("ssl_batch_size_gpu", 16)))
+    pin = device.startswith("cuda")
     augment = BarlowTwinsAugment(cfg["patch_size"])
     train_loader = DataLoader(
         PatchPairDataset(ssl_train, augment),
-        batch_size=cfg["barlow_batch_size"],
+        batch_size=batch_size,
         shuffle=True,
         drop_last=True,
+        pin_memory=pin,
+        num_workers=0,
     )
     val_loader = DataLoader(
         PatchPairDataset(ssl_val, augment),
-        batch_size=cfg["barlow_batch_size"],
+        batch_size=batch_size,
         shuffle=False,
         drop_last=False,
+        pin_memory=pin,
+        num_workers=0,
     )
+    print(f"  barlow batch_size: {batch_size}  n_train_patches: {len(ssl_train)}", flush=True)
 
     projector = BarlowProjection(int(info["embedding_dim"]), cfg["barlow_proj_dim"]).to(device)
     params = [p for p in encoder.parameters() if p.requires_grad] + list(projector.parameters())
@@ -184,7 +196,8 @@ def adapt_barlow_twins_fold(
                 stage.eval()
         train_losses = []
         for v1, v2 in train_loader:
-            v1, v2 = v1.to(device), v2.to(device)
+            v1 = v1.to(device, non_blocking=pin)
+            v2 = v2.to(device, non_blocking=pin)
             optim.zero_grad(set_to_none=True)
             z1 = projector(extractor.backbone_features(v1))
             z2 = projector(extractor.backbone_features(v2))
@@ -198,7 +211,8 @@ def adapt_barlow_twins_fold(
         val_losses = []
         with torch.no_grad():
             for v1, v2 in val_loader:
-                v1, v2 = v1.to(device), v2.to(device)
+                v1 = v1.to(device, non_blocking=pin)
+                v2 = v2.to(device, non_blocking=pin)
                 z1 = projector(extractor.backbone_features(v1))
                 z2 = projector(extractor.backbone_features(v2))
                 val_losses.append(

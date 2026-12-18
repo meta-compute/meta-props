@@ -9,6 +9,7 @@ import numpy as np
 
 from fracture_representation.four_way_benchmark.barlow import adapt_barlow_twins_fold
 from fracture_representation.four_way_benchmark.cache import build_embedding_cache
+from fracture_representation.four_way_benchmark.simsiam_adapt import adapt_simsiam_fold
 from fracture_representation.four_way_benchmark.coral import (
     apply_coral,
     fit_coral_transform,
@@ -166,7 +167,8 @@ def run_experiment_2_barlow(
         cfg,
     )
 
-    extractor = TinyViTFeatureExtractor(ckpt, device=cfg["feature_device"])
+    embed_device = cfg.get("ssl_device") or cfg.get("feature_device")
+    extractor = TinyViTFeatureExtractor(ckpt, device=embed_device)
     extractor.load_checkpoint()
     extractor.freeze_encoder()
     labelled_paths = [r.image_path for r in records]
@@ -237,8 +239,112 @@ def run_experiment_2_barlow(
     return _pack(
         metrics,
         note=(
-            "Barlow SSL on all 198 except val+test images. "
+            "Barlow SSL on all 198 except val+test images (GPU when available). "
             "Supervised head on train labels; metrics on test."
+        ),
+    )
+
+
+def run_experiment_5_simsiam(
+    records: list[LabelledImage],
+    all_image_paths: list[Path],
+    train_idx: np.ndarray,
+    val_idx: np.ndarray,
+    test_idx: np.ndarray,
+    output_dir: Path,
+    cfg: dict,
+) -> dict:
+    """SimSiam adaptation (same split/leakage rules as Barlow) + MLP; score test."""
+    Y = np.asarray(label_matrix(records), dtype=np.int64)
+    name_to_path = {p.name: p for p in all_image_paths}
+    held_out_names = {records[i].filename for i in list(val_idx) + list(test_idx)}
+    ssl_train_paths = [p for p in all_image_paths if p.name not in held_out_names]
+    ssl_excl_paths = [name_to_path[n] for n in held_out_names if n in name_to_path]
+
+    out = Path(output_dir)
+    ckpt = out / "checkpoints" / "experiment_5_simsiam" / "adapted_encoder.pth"
+    adapt_simsiam_fold(
+        Path(cfg["zenodo_checkpoint"]),
+        ssl_train_paths,
+        ssl_excl_paths,
+        ckpt,
+        cfg,
+    )
+
+    embed_device = cfg.get("ssl_device") or cfg.get("feature_device")
+    extractor = TinyViTFeatureExtractor(ckpt, device=embed_device)
+    extractor.load_checkpoint()
+    extractor.freeze_encoder()
+    labelled_paths = [r.image_path for r in records]
+    X, meta = extractor.extract_image_embeddings(
+        labelled_paths,
+        patch_size=cfg["patch_size"],
+        banner_mode=cfg["banner_mode"],
+        banner_bottom_px=cfg["banner_bottom_px"],
+        dark_frac_threshold=cfg["banner_dark_frac_threshold"],
+        batch_size=cfg["feature_batch_size"],
+    )
+    build_embedding_cache(
+        out,
+        name="simsiam_adapted",
+        image_embeddings=X,
+        image_meta=meta,
+        checkpoint_path=ckpt,
+        preprocessing_config={
+            "patch_size": cfg["patch_size"],
+            "banner_mode": cfg["banner_mode"],
+            "banner_bottom_px": cfg["banner_bottom_px"],
+        },
+        encoder_info=extractor.info,
+    )
+    result = train_multilabel_head(
+        X[train_idx],
+        Y[train_idx],
+        X[val_idx],
+        Y[val_idx],
+        checkpoint_path=out / "checkpoints" / "experiment_5_simsiam" / "head.pth",
+        device=cfg["supervised_device"],
+        hidden=cfg["mlp_hidden"],
+        dropout=cfg["mlp_dropout"],
+        epochs=cfg["supervised_epochs"],
+        lr=cfg["supervised_lr"],
+        weight_decay=cfg["supervised_weight_decay"],
+        patience=cfg["supervised_patience"],
+        seed=cfg["seed"],
+    )
+    from fracture_representation.four_way_benchmark.supervised import predict_multilabel_head
+
+    test_probs = predict_multilabel_head(
+        out / "checkpoints" / "experiment_5_simsiam" / "head.pth",
+        X[test_idx],
+        device=cfg["supervised_device"],
+    )
+    metrics = evaluate_multilabel(Y[test_idx], test_probs, threshold=cfg["decision_threshold"])
+    write_predictions_csv(
+        out / "predictions" / "experiment_5_simsiam" / "test_predictions.csv",
+        [records[i].image_id for i in test_idx],
+        [records[i].filename for i in test_idx],
+        Y[test_idx],
+        test_probs,
+        cfg["decision_threshold"],
+        "experiment_5_simsiam",
+        "test",
+    )
+    write_simple_metrics(
+        out / "metrics" / "experiment_5_simsiam" / "test_metrics.csv",
+        "experiment_5_simsiam",
+        metrics,
+        extra={
+            "n_ssl_train_images": len(ssl_train_paths),
+            "n_ssl_excluded": len(ssl_excl_paths),
+            "best_val_loss": result["best_val_loss"],
+        },
+    )
+    return _pack(
+        metrics,
+        note=(
+            "SimSiam SSL on all 198 except val+test images (GPU when available). "
+            "Proj/pred heads discarded; same MLP + test metrics as Barlow."
         ),
     )
 
