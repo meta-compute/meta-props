@@ -250,22 +250,42 @@ def _complete_metrics(Y_true, probs, threshold, base):
         tn = int(((Y_true[:, j] == 0) & (pred[:, j] == 0)).sum())
         precision = tp / (tp + fp) if tp + fp else 0.0
         recall = tp / (tp + fn) if tp + fn else 0.0
+        available = bool(base["per_label"][name].get("available", True))
         per_label[name] = {
             "f1": base["per_label"][name]["f1"],
-            "precision": precision,
-            "recall": recall,
-            "average_precision": float(average_precision_score(Y_true[:, j], probs[:, j]))
-            if len(np.unique(Y_true[:, j])) > 1 else None,
-            "confusion_matrix": {"tn": tn, "fp": fp, "fn": fn, "tp": tp},
+            "precision": precision if available else None,
+            "recall": recall if available else None,
+            "average_precision": (
+                float(average_precision_score(Y_true[:, j], probs[:, j]))
+                if available and len(np.unique(Y_true[:, j])) > 1 and np.isfinite(probs[:, j]).all()
+                else None
+            ),
+            "confusion_matrix": (
+                {"tn": tn, "fp": fp, "fn": fn, "tp": tp} if available else None
+            ),
         }
+    available_columns = [
+        j for j, name in enumerate(("dimple", "faceted", "intergranular", "tear"))
+        if base["per_label"][name].get("available", True)
+    ]
     return {
         **base,
-        "micro_f1": float(f1_score(Y_true, pred, average="micro", zero_division=0)),
+        "micro_f1": (
+            float(f1_score(Y_true[:, available_columns], pred[:, available_columns],
+                           average="micro", zero_division=0))
+            if available_columns else None
+        ),
         "per_label": per_label,
         "mAP": float(np.mean([v["average_precision"] for v in per_label.values()
                               if v["average_precision"] is not None])) if per_label else None,
-        "hamming_loss": float(hamming_loss(Y_true, pred)),
-        "exact_match_ratio": float(np.mean(np.all(Y_true == pred, axis=1))),
+        "hamming_loss": (
+            float(hamming_loss(Y_true[:, available_columns], pred[:, available_columns]))
+            if available_columns else None
+        ),
+        "exact_match_ratio": (
+            float(np.mean(np.all(Y_true[:, available_columns] == pred[:, available_columns], axis=1)))
+            if available_columns else None
+        ),
     }
 
 
@@ -310,7 +330,8 @@ def run_downstream_comparison(
                              dtype=np.int64)
         prototypes = build_label_prototypes(X[support], Y[support])
         scores, available = score_with_prototypes(X[test_idx], prototypes)
-        proto_probs = 1.0 / (1.0 + np.exp(-5.0 * scores))
+        finite_scores = np.nan_to_num(scores, nan=0.0, posinf=0.0, neginf=0.0)
+        proto_probs = 1.0 / (1.0 + np.exp(-5.0 * finite_scores))
         proto_base = evaluate_multilabel(
             Y[test_idx], proto_probs, threshold=cfg["decision_threshold"], available_labels=available)
         results[f"{encoder_name}_Prototype"] = _complete_metrics(
