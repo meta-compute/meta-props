@@ -1,0 +1,341 @@
+{
+  "Zenodo_MLP": {
+    "threshold": 0.5,
+    "macro_f1": 0.5416666666666667,
+    "per_label": {
+      "dimple": {
+        "f1": 0.7,
+        "precision": 0.7,
+        "recall": 0.7,
+        "average_precision": 0.8175,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 3,
+          "tp": 7
+        }
+      },
+      "faceted": {
+        "f1": 0.6666666666666666,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "average_precision": 0.602156862745098,
+        "confusion_matrix": {
+          "tn": 12,
+          "fp": 3,
+          "fn": 1,
+          "tp": 4
+        }
+      },
+      "intergranular": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "average_precision": 0.07142857142857142,
+        "confusion_matrix": {
+          "tn": 17,
+          "fp": 2,
+          "fn": 1,
+          "tp": 0
+        }
+      },
+      "tear": {
+        "f1": 0.8,
+        "precision": 0.8,
+        "recall": 0.8,
+        "average_precision": 0.9108386496544391,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 2,
+          "tp": 8
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.6909090909090909,
+    "mAP": 0.6004810209570272,
+    "hamming_loss": 0.2125,
+    "exact_match_ratio": 0.4
+  },
+  "Zenodo_Prototype": {
+    "threshold": 0.5,
+    "macro_f1": 0.61993561993562,
+    "per_label": {
+      "dimple": {
+        "f1": 0.7619047619047619,
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "average_precision": 0.7241161616161615,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 2,
+          "tp": 8
+        }
+      },
+      "faceted": {
+        "f1": 0.46153846153846156,
+        "precision": 0.375,
+        "recall": 0.6,
+        "average_precision": 0.6159663865546219,
+        "confusion_matrix": {
+          "tn": 10,
+          "fp": 5,
+          "fn": 2,
+          "tp": 3
+        }
+      },
+      "intergranular": {
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "average_precision": null,
+        "confusion_matrix": null
+      },
+      "tear": {
+        "f1": 0.6363636363636364,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "average_precision": 0.6334035409035409,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 5,
+          "fn": 3,
+          "tp": 7
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.6428571428571429,
+    "mAP": 0.657828696358108,
+    "hamming_loss": 0.3333333333333333,
+    "exact_match_ratio": 0.4
+  },
+  "Standard_SimSiam_MLP": {
+    "threshold": 0.5,
+    "macro_f1": 0.45789473684210524,
+    "per_label": {
+      "dimple": {
+        "f1": 0.631578947368421,
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "average_precision": 0.7747126403008755,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 4,
+          "tp": 6
+        }
+      },
+      "faceted": {
+        "f1": 0.5333333333333333,
+        "precision": 0.4,
+        "recall": 0.8,
+        "average_precision": 0.3924603174603174,
+        "confusion_matrix": {
+          "tn": 9,
+          "fp": 6,
+          "fn": 1,
+          "tp": 4
+        }
+      },
+      "intergranular": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "average_precision": 0.0625,
+        "confusion_matrix": {
+          "tn": 15,
+          "fp": 4,
+          "fn": 1,
+          "tp": 0
+        }
+      },
+      "tear": {
+        "f1": 0.6666666666666666,
+        "precision": 0.75,
+        "recall": 0.6,
+        "average_precision": 0.8744444444444445,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 2,
+          "fn": 4,
+          "tp": 6
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.5614035087719298,
+    "mAP": 0.5260293505514093,
+    "hamming_loss": 0.3125,
+    "exact_match_ratio": 0.3
+  },
+  "Standard_SimSiam_Prototype": {
+    "threshold": 0.5,
+    "macro_f1": 0.5565656565656565,
+    "per_label": {
+      "dimple": {
+        "f1": 0.7,
+        "precision": 0.7,
+        "recall": 0.7,
+        "average_precision": 0.5958225108225108,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 3,
+          "tp": 7
+        }
+      },
+      "faceted": {
+        "f1": 0.3333333333333333,
+        "precision": 0.2857142857142857,
+        "recall": 0.4,
+        "average_precision": 0.3254901960784313,
+        "confusion_matrix": {
+          "tn": 10,
+          "fp": 5,
+          "fn": 3,
+          "tp": 2
+        }
+      },
+      "intergranular": {
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "average_precision": null,
+        "confusion_matrix": null
+      },
+      "tear": {
+        "f1": 0.6363636363636364,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "average_precision": 0.688734827264239,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 5,
+          "fn": 3,
+          "tp": 7
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.5925925925925926,
+    "mAP": 0.5366825113883937,
+    "hamming_loss": 0.36666666666666664,
+    "exact_match_ratio": 0.25
+  },
+  "Regularised_SimSiam_MLP": {
+    "threshold": 0.5,
+    "macro_f1": 0.45789473684210524,
+    "per_label": {
+      "dimple": {
+        "f1": 0.7,
+        "precision": 0.7,
+        "recall": 0.7,
+        "average_precision": 0.812012987012987,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 3,
+          "tp": 7
+        }
+      },
+      "faceted": {
+        "f1": 0.5,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "average_precision": 0.3693939393939394,
+        "confusion_matrix": {
+          "tn": 11,
+          "fp": 4,
+          "fn": 2,
+          "tp": 3
+        }
+      },
+      "intergranular": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "average_precision": 0.058823529411764705,
+        "confusion_matrix": {
+          "tn": 13,
+          "fp": 6,
+          "fn": 1,
+          "tp": 0
+        }
+      },
+      "tear": {
+        "f1": 0.631578947368421,
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "average_precision": 0.8843939393939394,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 4,
+          "tp": 6
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.5517241379310345,
+    "mAP": 0.5311560988031576,
+    "hamming_loss": 0.325,
+    "exact_match_ratio": 0.25
+  },
+  "Regularised_SimSiam_Prototype": {
+    "threshold": 0.5,
+    "macro_f1": 0.5565656565656565,
+    "per_label": {
+      "dimple": {
+        "f1": 0.7,
+        "precision": 0.7,
+        "recall": 0.7,
+        "average_precision": 0.6565367965367965,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 3,
+          "tp": 7
+        }
+      },
+      "faceted": {
+        "f1": 0.3333333333333333,
+        "precision": 0.2857142857142857,
+        "recall": 0.4,
+        "average_precision": 0.4908333333333333,
+        "confusion_matrix": {
+          "tn": 10,
+          "fp": 5,
+          "fn": 3,
+          "tp": 2
+        }
+      },
+      "intergranular": {
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "average_precision": null,
+        "confusion_matrix": null
+      },
+      "tear": {
+        "f1": 0.6363636363636364,
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "average_precision": 0.6420436507936508,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 5,
+          "fn": 3,
+          "tp": 7
+        }
+      }
+    },
+    "n_images": 20,
+    "micro_f1": 0.5925925925925926,
+    "mAP": 0.5964712602212602,
+    "hamming_loss": 0.36666666666666664,
+    "exact_match_ratio": 0.25
+  }
+}

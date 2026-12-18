@@ -1,0 +1,18 @@
+{
+  "best_val_loss": -0.9193496942520142,
+  "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_8_simsiam_improved/checkpoints/improved_preservation_simsiam.pth",
+  "epochs": 30,
+  "unfreeze_report": {
+    "frozen": [
+      "patch_embed",
+      "stages.0",
+      "stages.1",
+      "stages.2",
+      "head"
+    ],
+    "trainable": [
+      "stages.3"
+    ],
+    "n_trainable_parameters": 8553636
+  }
+}

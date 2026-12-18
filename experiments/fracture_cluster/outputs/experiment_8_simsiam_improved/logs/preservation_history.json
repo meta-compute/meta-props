@@ -1,0 +1,272 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": -0.12821823785192946,
+    "val_loss": -0.5681832472483317,
+    "preservation_loss": 0.8887737347529485,
+    "n_original_images": 158,
+    "n_patches": 935,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 2,
+    "train_loss": -0.5083494624596531,
+    "val_loss": -0.6991470555464426,
+    "preservation_loss": 0.8196134390467305,
+    "n_original_images": 158,
+    "n_patches": 943,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 3,
+    "train_loss": -0.6234341926318555,
+    "val_loss": -0.7601867187768221,
+    "preservation_loss": 0.7489227706735785,
+    "n_original_images": 158,
+    "n_patches": 962,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 4,
+    "train_loss": -0.6797356982865641,
+    "val_loss": -0.7948961292996126,
+    "preservation_loss": 0.6989756760097319,
+    "n_original_images": 158,
+    "n_patches": 989,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 5,
+    "train_loss": -0.7079962327562529,
+    "val_loss": -0.8398867805798849,
+    "preservation_loss": 0.6662501867475181,
+    "n_original_images": 158,
+    "n_patches": 922,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 6,
+    "train_loss": -0.7179675861066129,
+    "val_loss": -0.8492045886814594,
+    "preservation_loss": 0.6350755185640159,
+    "n_original_images": 158,
+    "n_patches": 953,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 7,
+    "train_loss": -0.7449973040268201,
+    "val_loss": -0.8551770607630412,
+    "preservation_loss": 0.621249925689537,
+    "n_original_images": 158,
+    "n_patches": 948,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 8,
+    "train_loss": -0.7434543687207945,
+    "val_loss": -0.8729865431785584,
+    "preservation_loss": 0.593965982568675,
+    "n_original_images": 158,
+    "n_patches": 924,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 9,
+    "train_loss": -0.7605797696498132,
+    "val_loss": -0.8833361744880677,
+    "preservation_loss": 0.5774484461834354,
+    "n_original_images": 158,
+    "n_patches": 990,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 10,
+    "train_loss": -0.7609430109300921,
+    "val_loss": -0.8663306872049967,
+    "preservation_loss": 0.5617667352480273,
+    "n_original_images": 158,
+    "n_patches": 986,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 11,
+    "train_loss": -0.7720127459299766,
+    "val_loss": -0.88629682858785,
+    "preservation_loss": 0.5532287220328541,
+    "n_original_images": 158,
+    "n_patches": 941,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 12,
+    "train_loss": -0.7752849922432163,
+    "val_loss": -0.88855816796422,
+    "preservation_loss": 0.5561126717707006,
+    "n_original_images": 158,
+    "n_patches": 981,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 13,
+    "train_loss": -0.7893136593244844,
+    "val_loss": -0.8869813765798297,
+    "preservation_loss": 0.5531912837493218,
+    "n_original_images": 158,
+    "n_patches": 943,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 14,
+    "train_loss": -0.7878411908944448,
+    "val_loss": -0.8867706934611003,
+    "preservation_loss": 0.5477060524125894,
+    "n_original_images": 158,
+    "n_patches": 960,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 15,
+    "train_loss": -0.7817813985049724,
+    "val_loss": -0.905757486820221,
+    "preservation_loss": 0.557887700945139,
+    "n_original_images": 158,
+    "n_patches": 959,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 16,
+    "train_loss": -0.7901017217616725,
+    "val_loss": -0.905739713460207,
+    "preservation_loss": 0.5417592067544054,
+    "n_original_images": 158,
+    "n_patches": 980,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 17,
+    "train_loss": -0.7852854700437908,
+    "val_loss": -0.8921769522130489,
+    "preservation_loss": 0.5436996157313215,
+    "n_original_images": 158,
+    "n_patches": 928,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 18,
+    "train_loss": -0.793706267095003,
+    "val_loss": -0.8790916363398235,
+    "preservation_loss": 0.5384744449717099,
+    "n_original_images": 158,
+    "n_patches": 970,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 19,
+    "train_loss": -0.788798777720867,
+    "val_loss": -0.9002819299697876,
+    "preservation_loss": 0.5424088502032125,
+    "n_original_images": 158,
+    "n_patches": 930,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 20,
+    "train_loss": -0.7963374640982029,
+    "val_loss": -0.9077997446060181,
+    "preservation_loss": 0.5429418140043647,
+    "n_original_images": 158,
+    "n_patches": 939,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 21,
+    "train_loss": -0.7991112232208252,
+    "val_loss": -0.9054330885410309,
+    "preservation_loss": 0.5438308142125606,
+    "n_original_images": 158,
+    "n_patches": 955,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 22,
+    "train_loss": -0.8033238719067266,
+    "val_loss": -0.9109510660171509,
+    "preservation_loss": 0.5251254730166928,
+    "n_original_images": 158,
+    "n_patches": 993,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 23,
+    "train_loss": -0.804527219136556,
+    "val_loss": -0.9105009138584137,
+    "preservation_loss": 0.5353532301882903,
+    "n_original_images": 158,
+    "n_patches": 961,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 24,
+    "train_loss": -0.8095169698787947,
+    "val_loss": -0.9174930691719055,
+    "preservation_loss": 0.5290665184542284,
+    "n_original_images": 158,
+    "n_patches": 941,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 25,
+    "train_loss": -0.7996989012766285,
+    "val_loss": -0.9089426398277283,
+    "preservation_loss": 0.5336491841228068,
+    "n_original_images": 158,
+    "n_patches": 947,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 26,
+    "train_loss": -0.8066301778850392,
+    "val_loss": -0.9058363159497579,
+    "preservation_loss": 0.5292284432639424,
+    "n_original_images": 158,
+    "n_patches": 932,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 27,
+    "train_loss": -0.8135579581988059,
+    "val_loss": -0.9193496942520142,
+    "preservation_loss": 0.5295317925639071,
+    "n_original_images": 158,
+    "n_patches": 940,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 28,
+    "train_loss": -0.8060708704747652,
+    "val_loss": -0.9102084077894688,
+    "preservation_loss": 0.5129823616722173,
+    "n_original_images": 158,
+    "n_patches": 911,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 29,
+    "train_loss": -0.818081401545426,
+    "val_loss": -0.9181605497996013,
+    "preservation_loss": 0.5284271119483586,
+    "n_original_images": 158,
+    "n_patches": 929,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 30,
+    "train_loss": -0.8056796372441922,
+    "val_loss": -0.9046489223837852,
+    "preservation_loss": 0.5116813218189498,
+    "n_original_images": 158,
+    "n_patches": 938,
+    "lr": 1e-05
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": -0.2073475933020823,
+    "val_loss": -0.5649200300375621,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 935,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 2,
+    "train_loss": -0.5828898422798868,
+    "val_loss": -0.6797965347766877,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 943,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 3,
+    "train_loss": -0.6995935334154397,
+    "val_loss": -0.7547455169260502,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 962,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 4,
+    "train_loss": -0.7516378219569883,
+    "val_loss": -0.7836859541780808,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 989,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 5,
+    "train_loss": -0.7703445271171373,
+    "val_loss": -0.8191092014312744,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 922,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 6,
+    "train_loss": -0.7749121509680227,
+    "val_loss": -0.8333888351917267,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 953,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 7,
+    "train_loss": -0.798591034752982,
+    "val_loss": -0.8367379546165467,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 948,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 8,
+    "train_loss": -0.7973946754274697,
+    "val_loss": -0.8533766865730286,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 924,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 9,
+    "train_loss": -0.809952454220864,
+    "val_loss": -0.8688217878341675,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 990,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 10,
+    "train_loss": -0.8134259766628665,
+    "val_loss": -0.8566710988680521,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 986,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 11,
+    "train_loss": -0.8188502725403187,
+    "val_loss": -0.8741433978080749,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 941,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 12,
+    "train_loss": -0.8230170173858239,
+    "val_loss": -0.877669058740139,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 981,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 13,
+    "train_loss": -0.8398338394649958,
+    "val_loss": -0.8729203854288373,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 943,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 14,
+    "train_loss": -0.8377810413638751,
+    "val_loss": -0.8663273016611736,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 960,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 15,
+    "train_loss": -0.8372884926696619,
+    "val_loss": -0.8932405630747478,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 959,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 16,
+    "train_loss": -0.8413133292905683,
+    "val_loss": -0.8974599875509739,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 980,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 17,
+    "train_loss": -0.8410027751634861,
+    "val_loss": -0.884898766875267,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 928,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 18,
+    "train_loss": -0.8482790540476315,
+    "val_loss": -0.875153676668803,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 970,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 19,
+    "train_loss": -0.8469712932904562,
+    "val_loss": -0.8926135420799255,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 930,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 20,
+    "train_loss": -0.8544735933764506,
+    "val_loss": -0.8926734526952108,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 939,
+    "lr": 1e-05
+  },
+  {
+    "epoch": 21,
+    "train_loss": -0.8535175666213035,
+    "val_loss": -0.8932154561792102,
+    "preservation_loss": null,
+    "n_original_images": 158,
+    "n_patches": 955,
+    "lr": 1e-05
+  }
+]
