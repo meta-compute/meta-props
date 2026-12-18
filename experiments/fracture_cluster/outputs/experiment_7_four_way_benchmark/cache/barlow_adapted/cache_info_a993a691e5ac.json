@@ -1,0 +1,34 @@
+{
+  "name": "barlow_adapted",
+  "fingerprint": "a993a691e5ac",
+  "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/checkpoints/experiment_2_barlow_twins/adapted_encoder.pth",
+  "n_images": 198,
+  "embedding_dim": 576,
+  "preprocessing": {
+    "patch_size": 224,
+    "banner_mode": "fixed_bottom_px",
+    "banner_bottom_px": 96
+  },
+  "encoder_info": {
+    "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/checkpoints/experiment_2_barlow_twins/adapted_encoder.pth",
+    "model_name": "tiny_vit_21m_224.in1k",
+    "model_key": "tinyvit_21m",
+    "checkpoint_epoch": 15,
+    "num_classes_in_checkpoint_head": 3,
+    "embedding_dim": 576,
+    "feature": "forward_features \u2192 forward_head(pre_logits=True)",
+    "pretrained_imagenet_weights_loaded": false,
+    "weights_updated": false,
+    "device": "cuda",
+    "uses_old_brittle_ductile_head": false,
+    "uses_simsiam_projection_head": false,
+    "uses_simsiam_prediction_head": false,
+    "n_parameters": 20623299,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "load_strict": true
+  },
+  "image_embeddings_npy": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/cache/barlow_adapted/image_embeddings_a993a691e5ac.npy",
+  "image_meta_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/cache/barlow_adapted/image_meta_a993a691e5ac.csv",
+  "aggregation": "mean pool over non-overlapping 224 patches"
+}

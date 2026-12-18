@@ -8,6 +8,6 @@
   "n_images": 198,
   "n_patches": 4752,
   "save_patches": false,
-  "manifest_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\metadata\\image_to_patch_manifest.csv",
-  "banner_report_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\metadata\\banner_crop_report.csv"
+  "manifest_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/metadata/image_to_patch_manifest.csv",
+  "banner_report_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/metadata/banner_crop_report.csv"
 }

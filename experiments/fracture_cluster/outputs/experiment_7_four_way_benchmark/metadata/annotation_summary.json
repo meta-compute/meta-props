@@ -1,5 +1,6 @@
 {
-  "n_labelled": 43,
+  "n_labelled": 198,
+  "n_included_in_40": 40,
   "label_names": [
     "dimple",
     "faceted",
@@ -7,30 +8,32 @@
     "tear"
   ],
   "csv_label_columns": [
-    "dimple",
-    "faceted",
-    "inter-granular",
-    "tear"
+    "dimple_visible",
+    "facets_visible",
+    "intergranular_evidence",
+    "tearing_ridges_visible"
   ],
   "label_counts": {
     "dimple": {
-      "positive": 28,
-      "negative": 15
+      "positive": 79,
+      "negative": 119
     },
     "faceted": {
-      "positive": 9,
-      "negative": 34
+      "positive": 72,
+      "negative": 126
     },
     "intergranular": {
-      "positive": 14,
-      "negative": 29
+      "positive": 34,
+      "negative": 164
     },
     "tear": {
-      "positive": 11,
-      "negative": 32
+      "positive": 93,
+      "negative": 105
     }
   },
   "mutually_exclusive": false,
-  "annotation_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_4_morphology\\morphology_labels.csv",
-  "missing_values_converted_to_zero": false
+  "annotation_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/JOM_all_198_preliminary_morphology_annotations.csv",
+  "annotation_source": "JOM_all_198_preliminary_morphology_annotations.csv",
+  "missing_values_converted_to_zero": false,
+  "note": "All 198 images used for embeddings, Barlow, CORAL, and supervised 8:1:1. Prototype experiment uses included_in_40 subset only (for support)."
 }

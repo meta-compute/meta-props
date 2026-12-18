@@ -1,0 +1,70 @@
+{
+  "protocol": "fixed_8_1_1",
+  "train_size": 0.8,
+  "val_size": 0.1,
+  "test_size": 0.1,
+  "seed": 42,
+  "n_total": 198,
+  "n_train": 158,
+  "n_val": 20,
+  "n_test": 20,
+  "method_test_step": "random_shuffle_split_fallback",
+  "method_val_step": "sklearn_stratify_label_string",
+  "method": "mixed_or_fallback_8_1_1",
+  "split_unit": "original_image_id",
+  "patches_never_split_across_sets": true,
+  "train_label_counts": {
+    "dimple": {
+      "positive": 61,
+      "negative": 97
+    },
+    "faceted": {
+      "positive": 59,
+      "negative": 99
+    },
+    "intergranular": {
+      "positive": 29,
+      "negative": 129
+    },
+    "tear": {
+      "positive": 74,
+      "negative": 84
+    }
+  },
+  "val_label_counts": {
+    "dimple": {
+      "positive": 8,
+      "negative": 12
+    },
+    "faceted": {
+      "positive": 8,
+      "negative": 12
+    },
+    "intergranular": {
+      "positive": 4,
+      "negative": 16
+    },
+    "tear": {
+      "positive": 9,
+      "negative": 11
+    }
+  },
+  "test_label_counts": {
+    "dimple": {
+      "positive": 10,
+      "negative": 10
+    },
+    "faceted": {
+      "positive": 5,
+      "negative": 15
+    },
+    "intergranular": {
+      "positive": 1,
+      "negative": 19
+    },
+    "tear": {
+      "positive": 10,
+      "negative": 10
+    }
+  }
+}

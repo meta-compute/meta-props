@@ -1,7 +1,7 @@
 {
   "name": "zenodo_frozen",
-  "fingerprint": "0db5106c9a61",
-  "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+  "fingerprint": "7d6a1fc6fe3b",
+  "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/models/tinyvit_21m_finetune_best.pth",
   "n_images": 198,
   "embedding_dim": 576,
   "preprocessing": {
@@ -22,7 +22,7 @@
     "resize_original_to_224": false
   },
   "encoder_info": {
-    "checkpoint": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\models\\tinyvit_21m_finetune_best.pth",
+    "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/models/tinyvit_21m_finetune_best.pth",
     "model_name": "tiny_vit_21m_224.in1k",
     "model_key": "tinyvit_21m",
     "checkpoint_epoch": 3,
@@ -31,7 +31,7 @@
     "feature": "forward_features \u2192 forward_head(pre_logits=True)",
     "pretrained_imagenet_weights_loaded": false,
     "weights_updated": false,
-    "device": "cpu",
+    "device": "cuda",
     "uses_old_brittle_ductile_head": false,
     "uses_simsiam_projection_head": false,
     "uses_simsiam_prediction_head": false,
@@ -40,7 +40,7 @@
     "unexpected_keys": [],
     "load_strict": true
   },
-  "image_embeddings_npy": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\cache\\zenodo_frozen\\image_embeddings_0db5106c9a61.npy",
-  "image_meta_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\cache\\zenodo_frozen\\image_meta_0db5106c9a61.csv",
+  "image_embeddings_npy": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/cache/zenodo_frozen/image_embeddings_7d6a1fc6fe3b.npy",
+  "image_meta_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/cache/zenodo_frozen/image_meta_7d6a1fc6fe3b.csv",
   "aggregation": "mean pool over non-overlapping 224 patches"
 }

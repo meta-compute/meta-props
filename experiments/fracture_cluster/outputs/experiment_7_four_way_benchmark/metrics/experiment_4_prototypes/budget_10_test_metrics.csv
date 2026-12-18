@@ -1,0 +1,2 @@
+experiment,n_images,macro_f1,threshold,n_included_in_40_total,n_support_pool_train_only,excluded_from_support,budget,n_support_used,f1_dimple,cm_dimple_tn,cm_dimple_fp,cm_dimple_fn,cm_dimple_tp,f1_faceted,cm_faceted_tn,cm_faceted_fp,cm_faceted_fn,cm_faceted_tp,f1_intergranular,cm_intergranular_tn,cm_intergranular_fp,cm_intergranular_fn,cm_intergranular_tp,f1_tear,cm_tear_tn,cm_tear_fp,cm_tear_fn,cm_tear_tp
+experiment_4_prototypes_budget_10,20,0.5974358974358974,0.5,40,34,val/test images never used as prototypes,10,19,0.7,7,3,3,7,0.4,12,3,3,2,,,,,,0.6923076923076923,3,7,1,9

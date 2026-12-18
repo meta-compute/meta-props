@@ -1,0 +1,79 @@
+{
+  "unfreeze_report": {
+    "frozen": [
+      "patch_embed",
+      "stages.0",
+      "stages.1",
+      "stages.2",
+      "head"
+    ],
+    "trainable": [
+      "stages.3"
+    ],
+    "n_trainable_parameters": 8553636
+  },
+  "best_val_ssl_loss": -0.972092347840468,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": -0.6959970674877592,
+      "val_ssl_loss": -0.9344433595736822
+    },
+    {
+      "epoch": 2,
+      "train_loss": -0.9188678116305893,
+      "val_ssl_loss": -0.9561442385117213
+    },
+    {
+      "epoch": 3,
+      "train_loss": -0.9421334188309074,
+      "val_ssl_loss": -0.9631140778462092
+    },
+    {
+      "epoch": 4,
+      "train_loss": -0.9472667882699921,
+      "val_ssl_loss": -0.9685770670572916
+    },
+    {
+      "epoch": 5,
+      "train_loss": -0.9519409377809981,
+      "val_ssl_loss": -0.9717320327957472
+    },
+    {
+      "epoch": 6,
+      "train_loss": -0.9547358773683718,
+      "val_ssl_loss": -0.972092347840468
+    },
+    {
+      "epoch": 7,
+      "train_loss": -0.9547405125389636,
+      "val_ssl_loss": -0.9691584383447965
+    },
+    {
+      "epoch": 8,
+      "train_loss": -0.9520867609641921,
+      "val_ssl_loss": -0.9695650239785513
+    },
+    {
+      "epoch": 9,
+      "train_loss": -0.9508062483559192,
+      "val_ssl_loss": -0.969095304608345
+    },
+    {
+      "epoch": 10,
+      "train_loss": -0.951318663050871,
+      "val_ssl_loss": -0.9663890724380811
+    },
+    {
+      "epoch": 11,
+      "train_loss": -0.9504969036075431,
+      "val_ssl_loss": -0.966865194340547
+    }
+  ],
+  "n_train_images_for_ssl": 158,
+  "n_val_images_excluded": 40,
+  "val_images_used_in_ssl": false,
+  "device": "cuda",
+  "batch_size": 16,
+  "projection_prediction_discarded": true
+}
