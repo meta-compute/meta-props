@@ -1,0 +1,330 @@
+{
+  "status": "ok",
+  "note": "Prototypes (included_in_40_intersect_train). {'support_mode': 'included_in_40_intersect_train', 'n_included_in_40_total': 40, 'n_support_pool': 34, 'excluded_from_support': 'val/test images never used as prototypes'}",
+  "metrics": {
+    "threshold": 0.5,
+    "macro_f1": 0.6181818181818182,
+    "per_label": {
+      "dimple": {
+        "available": true,
+        "f1": 0.8181818181818182,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 3,
+          "fn": 1,
+          "tp": 9
+        }
+      },
+      "faceted": {
+        "available": true,
+        "f1": 0.4,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 7,
+          "fn": 2,
+          "tp": 3
+        }
+      },
+      "intergranular": {
+        "available": false,
+        "f1": null,
+        "confusion_matrix": null,
+        "note": "unavailable"
+      },
+      "tear": {
+        "available": true,
+        "f1": 0.6363636363636364,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 5,
+          "fn": 3,
+          "tp": 7
+        }
+      }
+    },
+    "n_images": 20
+  },
+  "support_info": {
+    "support_mode": "included_in_40_intersect_train",
+    "n_included_in_40_total": 40,
+    "n_support_pool": 34,
+    "excluded_from_support": "val/test images never used as prototypes"
+  },
+  "budgets": {
+    "5": {
+      "metrics": {
+        "threshold": 0.5,
+        "macro_f1": 0.5321212121212121,
+        "per_label": {
+          "dimple": {
+            "available": true,
+            "f1": 0.56,
+            "confusion_matrix": {
+              "tn": 2,
+              "fp": 8,
+              "fn": 3,
+              "tp": 7
+            }
+          },
+          "faceted": {
+            "available": true,
+            "f1": 0.4,
+            "confusion_matrix": {
+              "tn": 12,
+              "fp": 3,
+              "fn": 3,
+              "tp": 2
+            }
+          },
+          "intergranular": {
+            "available": false,
+            "f1": null,
+            "confusion_matrix": null,
+            "note": "unavailable"
+          },
+          "tear": {
+            "available": true,
+            "f1": 0.6363636363636364,
+            "confusion_matrix": {
+              "tn": 5,
+              "fp": 5,
+              "fn": 3,
+              "tp": 7
+            }
+          }
+        },
+        "n_images": 20
+      },
+      "sample_meta": {
+        "budget": 5,
+        "skipped": false,
+        "skip_reason": null,
+        "n_selected": 12,
+        "per_label": {
+          "dimple": {
+            "requested_pos": 5,
+            "available_pos": 15,
+            "selected_pos_in_support": 5,
+            "feasible": true,
+            "n_pos_final": 9,
+            "n_neg_final": 3
+          },
+          "faceted": {
+            "requested_pos": 5,
+            "available_pos": 9,
+            "selected_pos_in_support": 5,
+            "feasible": true,
+            "n_pos_final": 7,
+            "n_neg_final": 5
+          },
+          "intergranular": {
+            "requested_pos": 5,
+            "available_pos": 0,
+            "feasible": false,
+            "n_pos_final": 0,
+            "n_neg_final": 12
+          },
+          "tear": {
+            "requested_pos": 5,
+            "available_pos": 22,
+            "selected_pos_in_support": 5,
+            "feasible": true,
+            "n_pos_final": 11,
+            "n_neg_final": 1
+          }
+        },
+        "selected_indices": [
+          0,
+          1,
+          7,
+          11,
+          12,
+          15,
+          17,
+          20,
+          21,
+          29,
+          30,
+          31
+        ]
+      },
+      "n_support_used": 12
+    },
+    "10": {
+      "metrics": {
+        "threshold": 0.5,
+        "macro_f1": 0.5145454545454545,
+        "per_label": {
+          "dimple": {
+            "available": true,
+            "f1": 0.7,
+            "confusion_matrix": {
+              "tn": 7,
+              "fp": 3,
+              "fn": 3,
+              "tp": 7
+            }
+          },
+          "faceted": {
+            "available": true,
+            "f1": 0.36363636363636365,
+            "confusion_matrix": {
+              "tn": 11,
+              "fp": 4,
+              "fn": 3,
+              "tp": 2
+            }
+          },
+          "intergranular": {
+            "available": false,
+            "f1": null,
+            "confusion_matrix": null,
+            "note": "unavailable"
+          },
+          "tear": {
+            "available": true,
+            "f1": 0.48,
+            "confusion_matrix": {
+              "tn": 1,
+              "fp": 9,
+              "fn": 4,
+              "tp": 6
+            }
+          }
+        },
+        "n_images": 20
+      },
+      "sample_meta": {
+        "budget": 10,
+        "skipped": false,
+        "skip_reason": null,
+        "n_selected": 19,
+        "per_label": {
+          "dimple": {
+            "requested_pos": 10,
+            "available_pos": 15,
+            "selected_pos_in_support": 10,
+            "feasible": true,
+            "n_pos_final": 14,
+            "n_neg_final": 5
+          },
+          "faceted": {
+            "requested_pos": 10,
+            "available_pos": 9,
+            "selected_pos_in_support": 9,
+            "feasible": true,
+            "n_pos_final": 9,
+            "n_neg_final": 10
+          },
+          "intergranular": {
+            "requested_pos": 10,
+            "available_pos": 0,
+            "feasible": false,
+            "n_pos_final": 0,
+            "n_neg_final": 19
+          },
+          "tear": {
+            "requested_pos": 10,
+            "available_pos": 22,
+            "selected_pos_in_support": 10,
+            "feasible": true,
+            "n_pos_final": 18,
+            "n_neg_final": 1
+          }
+        },
+        "selected_indices": [
+          0,
+          1,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          17,
+          19,
+          20,
+          21,
+          23,
+          26,
+          29,
+          31
+        ]
+      },
+      "n_support_used": 19
+    },
+    "all": {
+      "metrics": {
+        "threshold": 0.5,
+        "macro_f1": 0.6181818181818182,
+        "per_label": {
+          "dimple": {
+            "available": true,
+            "f1": 0.8181818181818182,
+            "confusion_matrix": {
+              "tn": 7,
+              "fp": 3,
+              "fn": 1,
+              "tp": 9
+            }
+          },
+          "faceted": {
+            "available": true,
+            "f1": 0.4,
+            "confusion_matrix": {
+              "tn": 8,
+              "fp": 7,
+              "fn": 2,
+              "tp": 3
+            }
+          },
+          "intergranular": {
+            "available": false,
+            "f1": null,
+            "confusion_matrix": null,
+            "note": "unavailable"
+          },
+          "tear": {
+            "available": true,
+            "f1": 0.6363636363636364,
+            "confusion_matrix": {
+              "tn": 5,
+              "fp": 5,
+              "fn": 3,
+              "tp": 7
+            }
+          }
+        },
+        "n_images": 20
+      },
+      "sample_meta": {
+        "budget": "all",
+        "skipped": false,
+        "skip_reason": null,
+        "n_selected": 34,
+        "per_label": {
+          "dimple": {
+            "n_pos": 15,
+            "n_neg": 19
+          },
+          "faceted": {
+            "n_pos": 9,
+            "n_neg": 25
+          },
+          "intergranular": {
+            "n_pos": 0,
+            "n_neg": 34
+          },
+          "tear": {
+            "n_pos": 22,
+            "n_neg": 12
+          }
+        }
+      },
+      "n_support_used": 34
+    }
+  }
+}

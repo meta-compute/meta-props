@@ -1,0 +1,30 @@
+{
+  "dimple": {
+    "label": "dimple",
+    "n_pos": 14,
+    "n_neg": 5,
+    "available": true,
+    "unavailable_reason": null
+  },
+  "faceted": {
+    "label": "faceted",
+    "n_pos": 9,
+    "n_neg": 10,
+    "available": true,
+    "unavailable_reason": null
+  },
+  "intergranular": {
+    "label": "intergranular",
+    "n_pos": 0,
+    "n_neg": 19,
+    "available": false,
+    "unavailable_reason": "no positive examples in training fold"
+  },
+  "tear": {
+    "label": "tear",
+    "n_pos": 18,
+    "n_neg": 1,
+    "available": true,
+    "unavailable_reason": null
+  }
+}

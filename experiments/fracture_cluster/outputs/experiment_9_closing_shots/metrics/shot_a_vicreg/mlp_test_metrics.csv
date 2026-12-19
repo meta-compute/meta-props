@@ -1,0 +1,2 @@
+experiment,n_images,macro_f1,threshold,n_ssl_train_images,best_val_loss,f1_dimple,cm_dimple_tn,cm_dimple_fp,cm_dimple_fn,cm_dimple_tp,f1_faceted,cm_faceted_tn,cm_faceted_fp,cm_faceted_fn,cm_faceted_tp,f1_intergranular,cm_intergranular_tn,cm_intergranular_fp,cm_intergranular_fn,cm_intergranular_tp,f1_tear,cm_tear_tn,cm_tear_fp,cm_tear_fn,cm_tear_tp
+shot_a_vicreg_mlp,20,0.4855263157894737,0.5,158,0.5230472385883331,0.7,7,3,3,7,0.4,12,3,3,2,0.0,16,3,1,0,0.8421052631578947,9,1,2,8

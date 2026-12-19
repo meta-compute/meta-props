@@ -1,0 +1,21 @@
+experiment,split,image_id,filename,actual_dimple,pred_dimple,actual_faceted,pred_faceted,actual_intergranular,pred_intergranular,actual_tear,pred_tear
+shot_a_vicreg_mlp,test,JOM_066,600C (17).jpg,1,1,1,1,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_115,As-Rolled (53).jpg,1,1,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_017,As-Rolled (44).jpg,1,1,0,0,0,0,1,0
+shot_a_vicreg_mlp,test,JOM_142,1200C (16).jpg,1,0,0,0,0,0,0,1
+shot_a_vicreg_mlp,test,JOM_157,As-Rolled (62).jpg,0,0,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_127,1200C (56).jpg,1,0,1,0,0,0,1,0
+shot_a_vicreg_mlp,test,JOM_141,600C (58).jpg,0,0,0,1,0,1,1,1
+shot_a_vicreg_mlp,test,JOM_031,600C (60).jpg,0,0,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_019,600C (42).jpg,0,0,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_168,600C (38).jpg,0,1,0,0,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_159,1200C (60).jpg,0,0,0,1,0,1,0,0
+shot_a_vicreg_mlp,test,JOM_016,1200C (8).jpg,1,1,1,0,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_056,As-Rolled (1).jpg,0,0,1,1,0,1,0,0
+shot_a_vicreg_mlp,test,JOM_057,600C (37).jpg,0,1,0,0,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_116,As-Rolled (37).jpg,1,1,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_046,600C (9).jpg,1,0,0,0,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_125,As-Rolled (40).jpg,1,1,0,0,0,0,0,0
+shot_a_vicreg_mlp,test,JOM_010,1200C (32).jpg,1,1,0,1,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_148,600C (53).jpg,0,0,0,0,0,0,1,1
+shot_a_vicreg_mlp,test,JOM_086,As-Rolled (25).jpg,0,1,1,0,1,0,0,0

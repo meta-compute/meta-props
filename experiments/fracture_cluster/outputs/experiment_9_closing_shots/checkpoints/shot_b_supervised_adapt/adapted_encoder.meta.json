@@ -1,0 +1,73 @@
+{
+  "unfreeze_report": {
+    "frozen": [
+      "patch_embed",
+      "stages.0",
+      "stages.1",
+      "stages.2",
+      "head"
+    ],
+    "trainable": [
+      "stages.3"
+    ],
+    "n_trainable_parameters": 8553636
+  },
+  "best_val_loss": 0.575647908449173,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8418135419487953,
+      "val_loss": 0.7169687509536743
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7079889364540577,
+      "val_loss": 0.6493559896945953
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.646014729142189,
+      "val_loss": 0.6394328594207763
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5902933746576309,
+      "val_loss": 0.575647908449173
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5404464133083821,
+      "val_loss": 0.669834840297699
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4702124886214733,
+      "val_loss": 0.6580089002847671
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4388684470206499,
+      "val_loss": 0.6934021234512329
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.36901806481182575,
+      "val_loss": 0.7511266946792603
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3507265968248248,
+      "val_loss": 0.6719084262847901
+    }
+  ],
+  "n_train": 158,
+  "n_val": 20,
+  "device": "cuda",
+  "max_patches": 8,
+  "pos_weight": [
+    1.5901639461517334,
+    1.6779661178588867,
+    4.448276042938232,
+    1.1351351737976074
+  ]
+}

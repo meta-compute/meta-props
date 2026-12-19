@@ -1,0 +1,43 @@
+{
+  "threshold": 0.5,
+  "macro_f1": 0.5351803751803752,
+  "per_label": {
+    "dimple": {
+      "available": true,
+      "f1": 0.7619047619047619,
+      "confusion_matrix": {
+        "tn": 7,
+        "fp": 3,
+        "fn": 2,
+        "tp": 8
+      }
+    },
+    "faceted": {
+      "available": true,
+      "f1": 0.36363636363636365,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 4,
+        "fn": 3,
+        "tp": 2
+      }
+    },
+    "intergranular": {
+      "available": false,
+      "f1": null,
+      "confusion_matrix": null,
+      "note": "unavailable"
+    },
+    "tear": {
+      "available": true,
+      "f1": 0.48,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 9,
+        "fn": 4,
+        "tp": 6
+      }
+    }
+  },
+  "n_images": 20
+}
