@@ -7,6 +7,7 @@ from pathlib import Path
 from fracture_representation.config import (
     CHECKPOINT,
     EXPERIMENT_7_FOUR_WAY_BENCHMARK,
+    EXPERIMENT_9_CLOSING_SHOTS,
     IMAGE_SIZE,
     IMAGENET_MEAN,
     IMAGENET_STD,
@@ -150,3 +151,32 @@ def default_config(experiment_dir: Path | None = None) -> dict:
         "fallback_metadata_csv": str(METADATA_CSV),
         "fallback_output_dir": str(EXPERIMENT_7_FOUR_WAY_BENCHMARK),
     }
+
+
+def closing_shots_config(experiment_dir: Path | None = None) -> dict:
+    """Config for experiment_9 closing shots (does not change Exp7 defaults)."""
+    cfg = default_config(experiment_dir)
+    experiment_dir = Path(cfg["experiment_dir"])
+    cfg["output_dir"] = str(experiment_dir / "outputs" / "experiment_9_closing_shots")
+    cfg["fallback_output_dir"] = str(EXPERIMENT_9_CLOSING_SHOTS)
+    # Shot A — VICReg
+    cfg["vicreg_epochs"] = 20
+    cfg["vicreg_micro_batch"] = 16
+    cfg["vicreg_target_batch"] = 128
+    cfg["vicreg_backbone_lr"] = 1e-5
+    cfg["vicreg_head_lr"] = 1e-4
+    cfg["vicreg_weight_decay"] = 1e-4
+    cfg["vicreg_proj_dim"] = 512
+    cfg["vicreg_patience"] = 5
+    cfg["vicreg_sim_coeff"] = 25.0
+    cfg["vicreg_std_coeff"] = 25.0
+    cfg["vicreg_cov_coeff"] = 1.0
+    cfg["vicreg_preserve_lambda"] = 0.05
+    # Shot B — supervised last-stage adapt
+    cfg["supervised_adapt_epochs"] = 15
+    cfg["supervised_adapt_patience"] = 5
+    cfg["supervised_adapt_batch_size"] = 4
+    cfg["supervised_adapt_max_patches"] = 8
+    cfg["supervised_adapt_backbone_lr"] = 1e-5
+    cfg["supervised_adapt_head_lr"] = 1e-3
+    return cfg
