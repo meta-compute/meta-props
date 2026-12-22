@@ -22,6 +22,7 @@ EXPERIMENT_5_MIL_MORPHOLOGY = OUTPUTS / "experiment_5_mil_morphology"
 EXPERIMENT_6_FEWSHOT_LINEAR_PROBE = OUTPUTS / "experiment_6_fewshot_linear_probe"
 EXPERIMENT_7_FOUR_WAY_BENCHMARK = OUTPUTS / "experiment_7_four_way_benchmark"
 EXPERIMENT_9_CLOSING_SHOTS = OUTPUTS / "experiment_9_closing_shots"
+EXPERIMENT_10_ZERO_SHOT_DIMPLE = OUTPUTS / "experiment_10_zero_shot_dimple_density"
 NANOWIRE_STYLE_JOM_MORPHOLOGY = ROOT / "nanowire_style_jom_morphology"
 MORPHOLOGY_LABELS_CSV = EXPERIMENT_4_MORPHOLOGY / "morphology_labels.csv"
 PRELIMINARY_DOMINANT_ANNOTATIONS_CSV = (

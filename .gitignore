@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large model weights / local experiment artifacts (GitHub 100MB limit)
+*.pth
+*.pt
+experiments/fracture_cluster/outputs/**/checkpoints/
+experiments/fracture_cluster/outputs/experiment_10_*/
+experiments/fracture_cluster/_patch_cpu_nb.py
+experiments/fracture_cluster/_dump_nb_outputs.py
