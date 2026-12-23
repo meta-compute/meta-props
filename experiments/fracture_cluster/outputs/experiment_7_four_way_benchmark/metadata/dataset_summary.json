@@ -2,7 +2,7 @@
   "n_original_images": 198,
   "n_labelled": 198,
   "n_included_in_40": 40,
-  "inventory_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\outputs\\experiment_7_four_way_benchmark\\metadata\\dataset_inventory.csv",
+  "inventory_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_7_four_way_benchmark/metadata/dataset_inventory.csv",
   "label_names": [
     "dimple",
     "faceted",

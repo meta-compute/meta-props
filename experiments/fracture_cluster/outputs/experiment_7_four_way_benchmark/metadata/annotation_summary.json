@@ -32,7 +32,7 @@
     }
   },
   "mutually_exclusive": false,
-  "annotation_csv": "C:\\Vishnu\\phD\\repos\\meta-props\\experiments\\fracture_cluster\\JOM_all_198_preliminary_morphology_annotations.csv",
+  "annotation_csv": "/kaggle/working/meta-props/experiments/fracture_cluster/JOM_all_198_preliminary_morphology_annotations.csv",
   "annotation_source": "JOM_all_198_preliminary_morphology_annotations.csv",
   "missing_values_converted_to_zero": false,
   "note": "All 198 images used for embeddings, Barlow, CORAL, and supervised 8:1:1. Prototype experiment uses included_in_40 subset only (for support)."
