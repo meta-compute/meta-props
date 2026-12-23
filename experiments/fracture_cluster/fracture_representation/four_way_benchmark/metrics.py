@@ -102,6 +102,9 @@ def write_predictions_csv(
         }
         for j, name in enumerate(LABEL_NAMES):
             row[f"actual_{name}"] = int(Y_true[i, j])
+            row[f"prob_{name}"] = (
+                float(Y_prob[i, j]) if not np.isnan(Y_prob[i, j]) else ""
+            )
             row[f"pred_{name}"] = (
                 int(Y_pred[i, j]) if not np.isnan(Y_prob[i, j]) else ""
             )
