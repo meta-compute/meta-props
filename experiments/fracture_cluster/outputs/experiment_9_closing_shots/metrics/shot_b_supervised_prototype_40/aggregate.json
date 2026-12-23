@@ -54,14 +54,14 @@
     "5": {
       "metrics": {
         "threshold": 0.5,
-        "macro_f1": 0.5321212121212121,
+        "macro_f1": 0.5575757575757576,
         "per_label": {
           "dimple": {
             "available": true,
-            "f1": 0.56,
+            "f1": 0.6363636363636364,
             "confusion_matrix": {
-              "tn": 2,
-              "fp": 8,
+              "tn": 5,
+              "fp": 5,
               "fn": 3,
               "tp": 7
             }
@@ -153,7 +153,7 @@
     "10": {
       "metrics": {
         "threshold": 0.5,
-        "macro_f1": 0.5145454545454545,
+        "macro_f1": 0.5266666666666667,
         "per_label": {
           "dimple": {
             "available": true,
@@ -167,10 +167,10 @@
           },
           "faceted": {
             "available": true,
-            "f1": 0.36363636363636365,
+            "f1": 0.4,
             "confusion_matrix": {
-              "tn": 11,
-              "fp": 4,
+              "tn": 12,
+              "fp": 3,
               "fn": 3,
               "tp": 2
             }

@@ -12,57 +12,52 @@
     ],
     "n_trainable_parameters": 8553636
   },
-  "best_val_ssl_loss": 37.324539025624595,
+  "best_val_ssl_loss": 37.18022108078003,
   "history": [
     {
       "epoch": 1,
-      "train_loss": 37.718763306666986,
-      "val_ssl_loss": 37.80235576629639
+      "train_loss": 37.79982949198691,
+      "val_ssl_loss": 37.8540743192037
     },
     {
       "epoch": 2,
-      "train_loss": 36.52634709317919,
-      "val_ssl_loss": 37.620336850484215
+      "train_loss": 36.6188402847505,
+      "val_ssl_loss": 37.633581479390465
     },
     {
       "epoch": 3,
-      "train_loss": 35.764832886172016,
-      "val_ssl_loss": 37.553207874298096
+      "train_loss": 35.85707106612658,
+      "val_ssl_loss": 37.304558912913
     },
     {
       "epoch": 4,
-      "train_loss": 35.19240138452378,
-      "val_ssl_loss": 37.37094386418661
+      "train_loss": 35.28038497709892,
+      "val_ssl_loss": 37.18022108078003
     },
     {
       "epoch": 5,
-      "train_loss": 34.745338601125795,
-      "val_ssl_loss": 37.324539025624595
+      "train_loss": 34.85308889827818,
+      "val_ssl_loss": 37.46459229787191
     },
     {
       "epoch": 6,
-      "train_loss": 34.46001722667139,
-      "val_ssl_loss": 37.43637037277222
+      "train_loss": 34.505972848811616,
+      "val_ssl_loss": 37.357176780700684
     },
     {
       "epoch": 7,
-      "train_loss": 34.110098843283495,
-      "val_ssl_loss": 37.556372006734215
+      "train_loss": 34.193123275685195,
+      "val_ssl_loss": 37.3920521736145
     },
     {
       "epoch": 8,
-      "train_loss": 33.897660376320424,
-      "val_ssl_loss": 37.39153035481771
+      "train_loss": 33.90741042016258,
+      "val_ssl_loss": 37.53398482004801
     },
     {
       "epoch": 9,
-      "train_loss": 33.710338771623064,
-      "val_ssl_loss": 37.49950377146403
-    },
-    {
-      "epoch": 10,
-      "train_loss": 33.53099142441727,
-      "val_ssl_loss": 37.85956128438314
+      "train_loss": 33.70942714852347,
+      "val_ssl_loss": 37.53415218989054
     }
   ],
   "n_train_images_for_ssl": 158,

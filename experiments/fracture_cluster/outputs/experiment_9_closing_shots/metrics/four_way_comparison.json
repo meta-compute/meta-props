@@ -388,7 +388,7 @@
       "note": "Prototypes (included_in_40_intersect_train). {'support_mode': 'included_in_40_intersect_train', 'n_included_in_40_total': 40, 'n_support_pool': 34, 'excluded_from_support': 'val/test images never used as prototypes'}",
       "metrics": {
         "threshold": 0.5,
-        "macro_f1": 0.6386946386946387,
+        "macro_f1": 0.6181818181818182,
         "per_label": {
           "dimple": {
             "available": true,
@@ -402,10 +402,10 @@
           },
           "faceted": {
             "available": true,
-            "f1": 0.46153846153846156,
+            "f1": 0.4,
             "confusion_matrix": {
-              "tn": 10,
-              "fp": 5,
+              "tn": 8,
+              "fp": 7,
               "fn": 2,
               "tp": 3
             }
@@ -538,7 +538,7 @@
         "10": {
           "metrics": {
             "threshold": 0.5,
-            "macro_f1": 0.5351803751803752,
+            "macro_f1": 0.525079365079365,
             "per_label": {
               "dimple": {
                 "available": true,
@@ -552,10 +552,10 @@
               },
               "faceted": {
                 "available": true,
-                "f1": 0.36363636363636365,
+                "f1": 0.3333333333333333,
                 "confusion_matrix": {
-                  "tn": 11,
-                  "fp": 4,
+                  "tn": 10,
+                  "fp": 5,
                   "fn": 3,
                   "tp": 2
                 }
@@ -644,7 +644,7 @@
         "all": {
           "metrics": {
             "threshold": 0.5,
-            "macro_f1": 0.6386946386946387,
+            "macro_f1": 0.6181818181818182,
             "per_label": {
               "dimple": {
                 "available": true,
@@ -658,10 +658,10 @@
               },
               "faceted": {
                 "available": true,
-                "f1": 0.46153846153846156,
+                "f1": 0.4,
                 "confusion_matrix": {
-                  "tn": 10,
-                  "fp": 5,
+                  "tn": 8,
+                  "fp": 7,
                   "fn": 2,
                   "tp": 3
                 }
@@ -715,7 +715,7 @@
     },
     "metrics": {
       "threshold": 0.5,
-      "macro_f1": 0.6386946386946387,
+      "macro_f1": 0.6181818181818182,
       "per_label": {
         "dimple": {
           "available": true,
@@ -729,10 +729,10 @@
         },
         "faceted": {
           "available": true,
-          "f1": 0.46153846153846156,
+          "f1": 0.4,
           "confusion_matrix": {
-            "tn": 10,
-            "fp": 5,
+            "tn": 8,
+            "fp": 7,
             "fn": 2,
             "tp": 3
           }
@@ -816,14 +816,14 @@
         "5": {
           "metrics": {
             "threshold": 0.5,
-            "macro_f1": 0.5321212121212121,
+            "macro_f1": 0.5575757575757576,
             "per_label": {
               "dimple": {
                 "available": true,
-                "f1": 0.56,
+                "f1": 0.6363636363636364,
                 "confusion_matrix": {
-                  "tn": 2,
-                  "fp": 8,
+                  "tn": 5,
+                  "fp": 5,
                   "fn": 3,
                   "tp": 7
                 }
@@ -915,7 +915,7 @@
         "10": {
           "metrics": {
             "threshold": 0.5,
-            "macro_f1": 0.5145454545454545,
+            "macro_f1": 0.5266666666666667,
             "per_label": {
               "dimple": {
                 "available": true,
@@ -929,10 +929,10 @@
               },
               "faceted": {
                 "available": true,
-                "f1": 0.36363636363636365,
+                "f1": 0.4,
                 "confusion_matrix": {
-                  "tn": 11,
-                  "fp": 4,
+                  "tn": 12,
+                  "fp": 3,
                   "fn": 3,
                   "tp": 2
                 }

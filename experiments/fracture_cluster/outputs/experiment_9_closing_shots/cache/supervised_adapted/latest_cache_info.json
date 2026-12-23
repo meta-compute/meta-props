@@ -13,7 +13,7 @@
     "checkpoint": "/kaggle/working/meta-props/experiments/fracture_cluster/outputs/experiment_9_closing_shots/checkpoints/shot_b_supervised_adapt/adapted_encoder.pth",
     "model_name": "tiny_vit_21m_224.in1k",
     "model_key": "tinyvit_21m",
-    "checkpoint_epoch": 9,
+    "checkpoint_epoch": 11,
     "num_classes_in_checkpoint_head": 3,
     "embedding_dim": 576,
     "feature": "forward_features \u2192 forward_head(pre_logits=True)",

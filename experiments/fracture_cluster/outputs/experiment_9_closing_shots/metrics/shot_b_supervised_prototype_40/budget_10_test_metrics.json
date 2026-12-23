@@ -1,6 +1,6 @@
 {
   "threshold": 0.5,
-  "macro_f1": 0.5145454545454545,
+  "macro_f1": 0.5266666666666667,
   "per_label": {
     "dimple": {
       "available": true,
@@ -14,10 +14,10 @@
     },
     "faceted": {
       "available": true,
-      "f1": 0.36363636363636365,
+      "f1": 0.4,
       "confusion_matrix": {
-        "tn": 11,
-        "fp": 4,
+        "tn": 12,
+        "fp": 3,
         "fn": 3,
         "tp": 2
       }
