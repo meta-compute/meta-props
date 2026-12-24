@@ -1,42 +1,59 @@
 # JOM multi-label morphology transfer — experiment results
 
-Summary of TinyViT (Zenodo) → JOM SEM morphology classification work in `experiments/fracture_cluster/`.
+Summary of TinyViT (Zenodo) → JOM SEM morphology classification in `experiments/fracture_cluster/`.
 
 **Task:** multi-label visibility of dimple / faceted / intergranular / tear  
-**Labels:** 198 preliminary annotations; prototypes use `included_in_40 ∩ train` (~34 support)  
-**Split:** fixed image-level **8:1:1** (test **n = 20**)  
-**Primary metric:** macro-F1 on test (intergranular often unavailable under 40-support prototypes)
+**Labels:** 198 preliminary annotations; primary prototypes use `included_in_40 ∩ train` (~34 support)  
+**Main split:** fixed image-level **8:1:1** (test **n = 20**)  
+**Also:** scale-aware LOSO / random splits; multi-resolution VICReg suite  
+**Primary metric:** macro-F1 on held-out test (intergranular often unavailable under 40-support prototypes)
 
-**Notebooks**
+**Notebook**
 
-- `jom_four_way_transfer_benchmark.ipynb` — Exp 7–9 (+ improved SimSiam block)
-- `jom_closing_shots_benchmark.ipynb` — Exp 9 only (optional standalone)
+- `jom_four_way_transfer_benchmark.ipynb` — Exp 7–9, scale benchmark (LOSO + fold VICReg), Fixed-20 VICReg, additive multi-res VICReg suite
 
 **Metric sources**
 
 - `outputs/experiment_7_four_way_benchmark/metrics/four_way_comparison.csv`
 - `outputs/experiment_8_simsiam_improved/metrics/improved_four_way_comparison.csv`
 - `outputs/experiment_9_closing_shots/metrics/closing_shots_comparison.csv`
+- `outputs/experiment_10_scale_benchmark/metrics/scale_benchmark_frozen_summary.csv`
+- `outputs/experiment_10_scale_benchmark/metrics/scale_benchmark_vicreg_summary.csv`
+- `outputs/experiment_10_scale_benchmark/metrics/multi_res_vicreg_fixed20_suite.json`
 
 ---
 
-## Best result
+## Bottom line (scarce data)
+
+With ~198 multi-label parents and a 20-image test set, **few-shot prototypes on SSL-adapted (or strong frozen) features beat learned MLP / supervised fine-tune heads**.
+
+| Verdict | Detail |
+|---------|--------|
+| **Best approach when labels are scarce** | **Prototype head (`included_in_40 ∩ train`) + SSL-compatible backbone** — Zenodo TinyViT, optionally **VICReg**-adapted |
+| **Best measured Fixed-20 score** | **VICReg + prototypes (40)** → macro-F1 **0.639** |
+| **Strong simple default** | Frozen Zenodo + prototypes (40) → **0.620** (almost as good; no SSL cost) |
+| **Avoid** | MLP-only SSL heads, SimSiam/Barlow continuation, prototype **all-train** support, deeper FT for gains |
+
+**Conclusion:** Under data scarcity, invest in a **good pretrained/SSL representation** and a **curated prototype classifier**, not in training a large supervised head or aggressive fine-tuning. SSL (VICReg) is the adaptation that preserves Zenodo features and can give a thin prototype boost; the decisive ingredient is still the **prototype + curated support**, not MLP/FT.
+
+---
+
+## Best Fixed-20 results
 
 | Rank | Method | Macro-F1 | Notes |
 |------|--------|----------|--------|
-| **1** | **VICReg-adapted Zenodo + prototypes (40-support)** | **0.639** | Exp 9 Shot A; +0.019 vs frozen Zenodo+proto |
-| 2 | Frozen Zenodo + prototypes (40-support) | 0.620 | Exp 7 Exp4 / Exp 8 / Exp 9 baseline — strong, simple default |
-| 3 | Supervised last-stage adapt + prototypes (40) | 0.618 | Exp 9 Shot B — no clear gain |
-
-**Recommended working system:** **frozen Zenodo TinyViT + pos/neg prototypes** (macro-F1 **0.62**), unless you accept a thin SSL bump from **VICReg + prototypes (0.64)** that still needs multi-seed confirmation (n_test = 20).
-
-Do **not** prefer SimSiam/Barlow MLP heads or “all-train” prototype support from these runs.
+| **1** | **VICReg-adapted Zenodo + prototypes (40)** | **0.639** | Exp 9 Shot A / Fixed-20 VICReg; thin win vs frozen |
+| 2 | Multi-res VICReg + prototypes (40) | 0.628 | Additive suite; no clear gain over plain VICReg/Zenodo proto |
+| 3 | Frozen Zenodo + prototypes (40) | 0.620 | Exp 7/8/9 baseline — recommended practical default |
+| 4 | Supervised last-stage FT + prototypes (40) | 0.618 | Exp 9 Shot B / multi-res FT — flat or slightly worse |
+| — | Any **all-train** prototypes | 0.430 | Noisy support — ablation only |
+| — | MLP heads (Zenodo / VICReg / multi-res / FT) | ~0.49–0.55 | Consistently below proto-40 |
 
 ---
 
 ## Experiment 7 — Four-way benchmark
 
-Protocol: Zenodo TinyViT-21M features; same 8:1:1; test macro-F1 + confusion.
+Protocol: Zenodo TinyViT-21M features; same 8:1:1; test macro-F1.
 
 | Experiment | Method | Macro-F1 | Status |
 |------------|--------|----------|--------|
@@ -46,46 +63,34 @@ Protocol: Zenodo TinyViT-21M features; same 8:1:1; test macro-F1 + confusion.
 | 4 | Zenodo + prototypes (`included_in_40 ∩ train`) | **0.620** | ok — best in Exp 7 |
 | 5 | SimSiam SSL + MLP | 0.555 | ok — slight MLP bump, still &lt; prototypes |
 
-**Takeaways**
-
-- Prototypes beat MLP on frozen Zenodo features.
-- Vanilla Barlow / SimSiam adaptation did not beat frozen Zenodo for this target.
-- Intergranular remains the weak / often unavailable label under few-shot support.
+**Takeaways:** Prototypes beat MLP on frozen features. Vanilla Barlow/SimSiam + MLP did not beat Zenodo+proto.
 
 ---
 
 ## Experiment 8 — Improved SimSiam (± preservation)
 
-Same test protocol; MLP and prototype heads on Zenodo vs adapted embeddings.
-
 | Method | Macro-F1 |
 |--------|----------|
 | Zenodo + Prototype | **0.620** |
 | Zenodo + MLP | 0.542 |
-| Standard SimSiam + Prototype | 0.557 |
-| Regularised (preservation) SimSiam + Prototype | 0.557 |
+| Standard / Regularised SimSiam + Prototype | 0.557 |
 | Standard / Regularised SimSiam + MLP | 0.458 |
 
-**Takeaways**
-
-- Continued SimSiam (even with feature-preservation) **hurt** Zenodo features for morphology.
-- Matches literature: SimSiam often fails under domain shift / small batches when continuing from a strong in-domain init.
+**Takeaways:** Continued SimSiam **hurt** Zenodo features for morphology. Dead end under this domain shift / small-batch setting.
 
 ---
 
 ## Experiment 9 — Closing shots
-
-Shared prep through the same 8:1:1 split; outputs under `outputs/experiment_9_closing_shots/`.
 
 | Shot | Method | Macro-F1 (primary) | Detail |
 |------|--------|--------------------|--------|
 | Baseline | Zenodo + prototypes (40) | 0.620 | Fair reference |
 | **A** | **VICReg SSL → prototypes (40)** | **0.639** | SEM-safe augs, grad accum ~128, light Zenodo preserve |
 | A (secondary) | VICReg → MLP | 0.486 | MLP still weak |
-| B | Supervised last-stage adapt → proto (40) | 0.618 | Dimple↑, faceted↓ |
-| B (secondary) | Supervised adapt → proto (all-train) | 0.430 | Noisy support — avoid |
+| B | Supervised last-stage adapt → proto (40) | 0.618 | No clear gain |
+| B (secondary) | Supervised adapt → proto (all-train) | 0.430 | Avoid |
 
-**Per-label (prototype, budget=all)**
+**Per-label (prototype, where available)**
 
 | Label | Zenodo proto | VICReg proto | Supervised proto |
 |-------|--------------|--------------|------------------|
@@ -94,63 +99,94 @@ Shared prep through the same 8:1:1 split; outputs under `outputs/experiment_9_cl
 | Tear | 0.64 | 0.64 | 0.64 |
 | Intergranular | n/a (40-support) | n/a | n/a (40) / 0.0 (all-train) |
 
-**VICReg vs supervised adapt (same prototype head)**
+---
 
-| | VICReg + proto | Supervised adapt + proto |
-|--|----------------|---------------------------|
-| Backbone signal | Unlabeled patch views (SSL) | 198 multi-label BCE |
-| Optimizes | Representation geometry | Class prediction |
-| Outcome here | Small win (+0.02) | Flat vs frozen Zenodo+proto |
+## Experiment 10 — Scale / magnification robustness
+
+Physical `scale_um` (scale-bar label length, not µm/px). Same prototype downstream unless noted.
+
+### Frozen Zenodo (random vs LOSO)
+
+| Protocol | Macro-F1 (summary) |
+|----------|--------------------|
+| Random parent splits (seeds 42–46), mean±std | **0.614 ± 0.059** |
+| LOSO mean (eligible scales) | lower; hard drop at coarse bars |
+
+| Held-out scale | Macro-F1 (frozen) | mAP (frozen) |
+|----------------|-------------------|--------------|
+| 10 µm | 0.701 | 0.779 |
+| 20 µm | 0.702 | 0.798 |
+| 40 µm | 0.691 | 0.743 |
+| 50 µm | 0.612 | 0.681 |
+| 100 µm | 0.372 | 0.381 |
+| 200 µm | 0.425 | 0.551 |
+| 400 µm | 0.0 | 0.143 |
+
+### Fold-specific VICReg (LOSO / random) — prototypes on fold train
+
+| Fold | Macro-F1 | mAP |
+|------|----------|-----|
+| Random seed 42 | 0.646 | 0.691 |
+| LOSO 10 µm | 0.712 | 0.725 |
+| LOSO 20 µm | 0.729 | 0.733 |
+| LOSO 40 µm | 0.691 | 0.728 |
+| LOSO 50 µm | 0.607 | 0.701 |
+| LOSO 100 µm | 0.395 | 0.345 |
+| LOSO 200 µm | 0.475 | 0.527 |
+| LOSO 400 µm | 0.0 | 0.125 |
+
+**Takeaways:** Cross-scale generalisation is the hard problem. Fold VICReg does not remove the collapse at 100/200/400 µm. Keep per-fold LOSO encoders for the record; do **not** pick one LOSO weight as a global “best” model.
+
+### Fixed-20 VICReg (leakage-controlled) vs multi-res suite
+
+| Head | Plain Fixed-20 VICReg | Multi-res VICReg suite |
+|------|----------------------|-------------------------|
+| MLP only | ~0.496 | **0.551** |
+| Prototype-40 | **~0.639** | 0.628 |
+| Prototype all-train | 0.430 | 0.430 |
+| FT MLP | — | 0.511 |
+| FT Prototype-40 | — | 0.618 |
+| FT Prototype all-train | — | 0.430 |
+
+**Takeaways:** Multi-resolution (digital pyramid) VICReg did **not** beat plain VICReg/Zenodo **proto-40**. FT still does not help. Confirms: under scarcity, **stop chasing SSL/FT tricks** once proto-40 ≈ 0.62–0.64.
 
 ---
 
-## Cross-experiment leaderboard (test macro-F1)
+## Cross-experiment Fixed-20 leaderboard (test macro-F1)
 
-| Method | Exp | Macro-F1 |
-|--------|-----|----------|
-| VICReg + prototypes (40) | 9A | **0.639** |
+| Method | Source | Macro-F1 |
+|--------|--------|----------|
+| VICReg + prototypes (40) | 9A / Fixed-20 | **0.639** |
+| Multi-res VICReg + prototypes (40) | Exp 10 suite | 0.628 |
 | Zenodo + prototypes (40) | 7/8/9 | **0.620** |
-| Supervised adapt + prototypes (40) | 9B | 0.618 |
+| Supervised / FT + prototypes (40) | 9B / multi-res FT | 0.618 |
+| Multi-res VICReg + MLP | Exp 10 suite | 0.551 |
 | Improved SimSiam + prototypes | 8 | 0.557 |
-| SimSiam + MLP | 7.5 | 0.555 |
-| Zenodo + MLP | 7.1 | 0.542 |
-| Barlow + MLP | 7.2 | 0.536 |
-| SimSiam + MLP (improved) | 8 | 0.458 |
-| CORAL | 7.3 | blocked |
+| SimSiam + MLP | 7 | 0.555 |
+| Zenodo + MLP | 7 | 0.542 |
+| Barlow + MLP | 7 | 0.536 |
+| Prototype all-train (any backbone) | 9B / Fixed-20 | 0.430 |
 
 ---
 
 ## Conclusions
 
-1. **Best practical baseline:** frozen Zenodo TinyViT + few-shot prototypes on the curated 40-subset support.
-2. **Best measured score:** VICReg adaptation + same prototypes (**0.639**) — first SSL recipe that did not destroy Zenodo features; gain is small and fragile on n=20.
-3. **SimSiam / Barlow continuation** was a dead end for this JOM transfer setting.
-4. **Supervised last-stage fine-tune** did not beat frozen Zenodo+prototypes under the fair protocol.
-5. **Intergranular** and **faceted** remain the hard labels; evaluation noise is high with 20 test images.
+1. **When data is scarce, the best approach is prototype few-shot classification on an SSL-compatible pretrained backbone** (Zenodo TinyViT ± **VICReg**). Curated support (`included_in_40 ∩ train`) matters as much as the encoder.
+2. **Best measured score:** VICReg + proto-40 (**0.639**). **Best practical default:** frozen Zenodo + proto-40 (**0.620**) if you want zero SSL cost.
+3. **SSL that works here:** VICReg (SEM-safe augs, last-stage only, light preserve). **SSL that fails:** SimSiam / Barlow continuation for this transfer.
+4. **Supervised last-stage FT and deeper heads** do not beat prototypes under the fair Fixed-20 protocol.
+5. **Prototype all-train** dilutes the means — keep as ablation only (**~0.43**).
+6. **Physical scale LOSO** remains unsolved by fold VICReg or digital multi-res pyramids; coarse magnifications stay weak. Treat scale robustness as a separate, harder problem than Fixed-20 morphology transfer.
+7. **Classification track (Fixed-20):** closed for engineering use at **proto-40 ≈ 0.62–0.64**. Further SSL/FT sweeps are low value without more labels or true multi-mag pairs.
 
 ---
 
-## Next steps (ideas)
+## Next steps (outside this closed track)
 
-Prioritize in order; do **not** reopen vanilla SimSiam/Barlow continuation.
-
-1. **Stabilize the winner**  
-   Multi-seed or repeated stratified splits for Zenodo+proto vs VICReg+proto; report mean±std macro-F1 and per-label F1. Only then claim VICReg as an upgrade.
-
-2. **Fix rare labels (especially intergranular)**  
-   Targeted annotation / rebalancing; class-aware prototype thresholds; or exclude intergranular from macro until positives exist in support *and* test.
-
-3. **Semi-supervised (not pure SSL)**  
-   FixMatch-style consistency using the 198 labels + unlabeled JOM patches — closer to what worked in fracture-surface literature than more SimSiam.
-
-4. **Scale / magnification-aware patches (deferred earlier)**  
-   Multi-scale or mag-conditioned tiling once classification is locked; treat as a new experiment line, not a tweak to Exp 9.
-
-5. **CORAL / source alignment**  
-   Only if Zenodo-domain source embeddings (same TinyViT + preprocessing) become available; otherwise leave blocked.
-
-6. **Close classification track for engineering use**  
-   Ship **Zenodo + prototypes (0.62)** as the default; optionally A/B VICReg+proto after (1). Move effort to interpretation, active labeling, or multi-scale rather than more SSL heads.
+1. **Morphology ops default:** ship Zenodo (or VICReg) + proto-40; optional multi-seed confirmation only if claiming VICReg as a hard upgrade.
+2. **Dimple feasibility:** visual QA / human-checked overlays from the zero-shot SAM path — not more morphology SSL.
+3. **Scale (only if needed):** true cross-scale objectives or more labels; not another Fixed-20 encoder bake-off.
+4. **Rare labels:** targeted annotation for intergranular / faceted before new heads.
 
 ---
 
@@ -158,10 +194,11 @@ Prioritize in order; do **not** reopen vanilla SimSiam/Barlow continuation.
 
 | Path | Role |
 |------|------|
-| `experiments/fracture_cluster/jom_four_way_transfer_benchmark.ipynb` | Main notebook (Exp 7–9) |
-| `experiments/fracture_cluster/fracture_representation/four_way_benchmark/` | Shared code |
+| `experiments/fracture_cluster/jom_four_way_transfer_benchmark.ipynb` | Main notebook (Exp 7–10 + multi-res cells) |
+| `experiments/fracture_cluster/fracture_representation/four_way_benchmark/` | Shared code (`vicreg_adapt`, `multi_res_vicreg_*`, prototypes, …) |
 | `outputs/experiment_7_four_way_benchmark/` | Exp 7 metrics |
 | `outputs/experiment_8_simsiam_improved/` | Improved SimSiam |
 | `outputs/experiment_9_closing_shots/` | VICReg + supervised closing shots |
+| `outputs/experiment_10_scale_benchmark/` | LOSO / Fixed-20 / multi-res suite |
 
-*Last updated from pulled results on main (Exp 7–9 comparison CSVs).*
+*Last updated: Exp 7–9 + scale LOSO + Fixed-20 / multi-res VICReg suite (Kaggle + local). Classification Fixed-20 track concluded.*

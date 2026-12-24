@@ -4,4 +4,4 @@ In-repo wiki pages (GitHub’s `.wiki.git` is not initialized yet; these live un
 
 ## Pages
 
-- [JOM Morphology Classification Results](JOM-Morphology-Classification-Results.md) — Exp 7–9 leaderboard, best method, next steps
+- [JOM Morphology Classification Results](JOM-Morphology-Classification-Results.md) — Exp 7–10 leaderboard, scale/LOSO, multi-res VICReg; scarce-data conclusion (prototypes + SSL)
