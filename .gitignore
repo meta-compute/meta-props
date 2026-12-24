@@ -229,3 +229,4 @@ experiments/fracture_cluster/outputs/**/checkpoints/
 experiments/fracture_cluster/outputs/experiment_10_*/
 experiments/fracture_cluster/_patch_cpu_nb.py
 experiments/fracture_cluster/_dump_nb_outputs.py
+experiments/fracture_cluster/_append_multi_res_nb.py
